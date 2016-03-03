@@ -6,6 +6,6 @@ Deadpool is a repository of various **public** white-box cryptographic implement
 * This wiki which provide tutorials which show, step by step, how to use the tools and techniques to extract the key from the white-box implementation  
 
 # Tutorials
-This is a work in progress and more tutorials will be in the near future.
+This is a work in progress and more tutorials will be added in the near future.
 
 [[Tutorial #1: DCA against Wyseur 2007 challenge]]
