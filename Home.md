@@ -1,5 +1,11 @@
-Todo...
+This is the wiki page associated to the [SideChannelMarvels/Deadpool](https://github.com/SideChannelMarvels/Deadpool) project.
+
+Deadpool is a repository of various **public** white-box cryptographic implementations together with methods on how to extract the secret key. To summarize:
+* The Deadpool repository provides the scripts (which in turn use the tools from [SideChannelMarvels/Tracer](https://github.com/SideChannelMarvels/Tracer) and [SideChannelMarvels/Daredevil](https://github.com/SideChannelMarvels/Daredevil)) 
+* Our [article](http://eprint.iacr.org/2015/753) which summarizes the results
+* This wiki which provide tutorials which show, step by step, how to use the tools and techniques to extract the key from the white-box implementation  
 
 # Tutorials
+This is a work in progress and more tutorials will be in the near future.
 
 [[Tutorial #1: DCA against Wyseur 2007 challenge]]
