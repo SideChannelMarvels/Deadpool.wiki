@@ -18,7 +18,7 @@ We could jump directly to the attack but it's always nice to have some visual su
 Once it's installed, acquiring an execution trace is as easy as:
 
 ```
-Tracer -t mongo -- ./wbDES 11 22 33 44 55 66 77 88
+Tracer -t sqlite -- ./wbDES 11 22 33 44 55 66 77 88
 ```
 
 The trace, containing all the executed instructions, read and written data and their addresses, is now in a database.
@@ -28,7 +28,7 @@ To have a quick overview of what's happening, we'll use TraceGraph, the third to
 tracegraph &
 ```
 
-From there you can connect to the local database and open our fresh trace. After rescaling with the "Overview zoom" command you'll get something like this:
+From there you can open the sqlite DB file and open our fresh trace. After rescaling with the "Overview zoom" command you'll get something like this:
 
 [[https://github.com/SideChannelMarvels/Deadpool/blob/master/wbs_des_wyseur2007/traces/visual_trace_full.png|alt=Full trace]]
 
