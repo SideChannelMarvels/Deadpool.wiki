@@ -63,6 +63,15 @@ So just run it:
 ./Tracer2bin.py
 ```
 
+By default the script is using TracerPIN but you can change it to use TracerGrind:
+
+```diff
+-TOOL='PIN32'
+-#TOOL='VALGRIND32'
++#TOOL='PIN32'
++TOOL='VALGRIND32'
+```
+
 The traces will be attacked by our last tool in the [Daredevil repository](https://github.com/SideChannelMarvels/Daredevil). To convert them to a compatible format and generate automatically a configuration file, run:
 
 ```
