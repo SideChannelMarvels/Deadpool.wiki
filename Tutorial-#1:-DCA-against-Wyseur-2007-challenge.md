@@ -234,7 +234,7 @@ Rank   Correlation    Key       Sample(s)
 ```
 
 The first key byte of the first round key is, according to the tool: 0x14.
-Repeating the attack on the other S-Boxes reveals that the 6-bit keys of the first round are 14:02:32:2c:31:20:0f:07 and the corresponding DES key is 3032343234363236 because, yes, DES key scheduling is invertible.
+Repeating the attack on the other S-Boxes reveals that the 6-bit keys of the first round are `14:02:32:2c:31:20:0f:07` and the corresponding DES key is `3032343234363236` because, yes, DES key scheduling is invertible.
 
 Verification:
 ```
