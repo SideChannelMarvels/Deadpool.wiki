@@ -67,8 +67,6 @@ By default the script is using TracerPIN but you can change it to use TracerGrin
 
 ```diff
 -TOOL='PIN32'
--#TOOL='VALGRIND32'
-+#TOOL='PIN32'
 +TOOL='VALGRIND32'
 ```
 
