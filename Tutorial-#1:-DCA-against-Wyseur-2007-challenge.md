@@ -12,10 +12,16 @@ OUTPUT:   c4 03 d3 2e 2b c6 cf ee.
 
 First step is to trace the executable so it's naturally in the [Tracer repository](https://github.com/SideChannelMarvels/Tracer) that we'll find ammunitions. TracerGrind is an instrumentation plugin for Valgrind while TracerPIN is one for Intel PIN.
 TraceGraph is a GUI to visualize execution traces.
-In this example we'll start with TracerGrind and TraceGraph.
+In this example we'll start with TracerPIN and TraceGraph.
 We could jump directly to the attack but it's always nice to have some visual support, which is especially useful to find the sweet spot where the actual crypto is activated in larger binaries.
 
-Once it's installed, acquiring an execution trace can be done by first identifying the address range of the binary:
+Once it's installed, acquiring an execution trace is as easy as:
+
+```bash
+Tracer -t sqlite -- ./wbDES 11 22 33 44 55 66 77 88
+```
+
+Alternatively, acquiring a trace with TracerGrind can be done by first identifying the address range of the binary:
 
 ```bash
 objdump -p wbDES |grep -A1 LOAD|grep -B1 "r.x"
@@ -30,7 +36,7 @@ valgrind --tool=tracergrind --filter=0x08048000-0x08100000 --output=wbDES.trace 
 sqlitetrace wbDES.trace wbDES.db
 ```
 
-The trace, containing all the executed instructions, read and written data and their addresses, is now in a database.
+The trace, no matter if you used TracerPIN or TracerGrind, is now in a sqlite database containing all the executed instructions, read and written data and their addresses.
 To have a quick overview of what's happening, we'll use TraceGraph, the third tool of that repository.
 
 ```
