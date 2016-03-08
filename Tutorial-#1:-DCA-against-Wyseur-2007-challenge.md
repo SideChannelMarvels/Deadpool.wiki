@@ -61,6 +61,14 @@ So just run it:
 
 ```
 ./Tracer2bin.py
+00000 F9B247990D90C1F3 -> AE90B8FBD1FC36CD
+00001 0FD6AE2BD86D6178 -> EBA637804BB3417F
+00002 222C10E967C93DFB -> 3130E6D763CB113D
+00003 582CBC2F0DBAA3DA -> 36F1FDF96EF99F5C
+00004 77F7E7B85708F642 -> 5526806DBBF8F57C
+00005 3FAD5C7299310488 -> 0162523640E445B9
+00006 04305FFFA97E76FF -> E4CFAD2453A2B74E
+etc
 ```
 
 By default the script is using TracerPIN but you can change it to use TracerGrind if you want to test it:
@@ -78,15 +86,18 @@ The traces will be attacked by our last tool in the [Daredevil repository](https
   
 There is also another script ./bin2trs.py in case you want to import the traces in Riscure Inspector tool.
 
+Now traces can be attacked by Daredevil.  
+Here, looking at the `addr8_r_100_72072.*` set, which is the set of `100` traces made of the last byte of the addresses (`addr8`) of the 1-byte data having been read (`r`) from memory (and there were indeed `72072/8` such bytes), we have:
+
 ```
-daredevil -c addr8_r_50_72072.config
+daredevil -c addr8_r_100_72072.config
 [CONFIGURATION]
   [GENERAL]
 	Number of threads:	 8
 	Index first sample:	 0
 	Number of samples:	 72072
-	Total number traces:	 50
-	Target number traces:	 50
+	Total number traces:	 100
+	Target number traces:	 100
 	Total number keys:	 64
 	Attack order:		 1
 	Return Type:		 d
@@ -107,14 +118,14 @@ daredevil -c addr8_r_50_72072.config
 	Transpose traces:	 True
 	Total number samples:	 72072
 	Traces:
-	1. addr8_r_50_72072.trace	 [50x72072]
+	1. addr8_r_100_72072.trace	 [100x72072]
   [GUESSES]
 	Guesses files:		 1
 	Guesses type:		 u
 	Transpose guesses:	 True
 	Total columns guesses:	 8
 	Guesses:
-		1. addr8_r_50_72072.plain	 [50x8]
+		1. addr8_r_100_72072.plain	 [100x8]
 [/CONFIGURATION]
 
 [INFO] Lookup table specified at LUT/DES_SBOX
@@ -179,9 +190,9 @@ Best bit: 0 rank: 0.               1    0x7       4642
 ```
 
 Here we already provided the correct DES key in the configuration file and the tool returned the rank of each of the correct 6-bit round key bytes amongst all the key candidates.
-50 traces are largely enough to rank the correct key bytes in first position (rank=0). Comparatively, we talk about hundreds of thousands of traces when attacking smartcards...
+100 traces are largely enough to rank the correct key bytes in first position (rank=0) and actually about 20 is already enough. Comparatively, we talk about hundreds of thousands of traces when attacking smartcards...
 
-To demonstrate an attack without knowing the key, one can edit the generated addr8_r_50_72072.config file to comment out the correct key and choose which 6-bit key byte to break (e.g. bytenum=0 to attack the first DES S-Box).
+To demonstrate an attack without knowing the key, one can edit the generated `addr8_r_100_72072.config` file to comment out the correct key and choose which 6-bit key byte to break (e.g. bytenum=0 to attack the first DES S-Box).
 Run again the attack:
 
 ```
@@ -230,5 +241,53 @@ Verification:
 echo 11 22 33 44 55 66 77 88|xxd -r -p|openssl enc -e -des-ecb -nopad -K 3032343234363236|xxd -p
 c403d32e2bc6cfee
 ```
+
+You've maybe notice that `Tracer2bin.py` created also another set of traces `stack8_w_100_3104.*`. Those are the 1-byte data having been written to the stack.
+
+```
+daredevil -c stack8_w_100_3104.config
+...
+[INFO] Attack of byte number 0 done in 0.026499 seconds.
+Best bit: 3 rank: 5.       -0.557003    0x14      1669
+[INFO] Attack of byte number 1 done in 0.024592 seconds.
+Best bit: 0 rank: 15.       -0.522976    0x2        839
+Best bit: 3 rank: 2.         0.59103    0x2        914
+etc
+```
+
+Here the attack clearly fails. So there is no obvious correlation between 1-byte values written to the stack and outputs of the DES S-Boxes.
+But you can tell Daredevil to target other bits than the direct output of the S-Boxes.
+E.g. to target the first round output, i.e. the S-Boxes outputs combined with the left part of the cipher input, edit `stack8_w_100_3104.config` and add to the `[General]` section:
+
+```
+des_switch=DES_8_64_ROUND
+```
+
+Run again the attack:
+```
+daredevil -c stack8_w_100_3104.config |egrep "INFO|Best"
+[INFO] File LUT/DES_SBOX not found, using /usr/local/share/daredevil/LUT/DES_SBOX instead.
+[INFO] Lookup table specified at LUT/DES_SBOX
+[INFO] Attack of byte number 0 done in 0.054851 seconds.
+Best bit: 0 rank: 0.       -0.748347    0x14       410
+[INFO] Attack of byte number 1 done in 0.041822 seconds.
+Best bit: 0 rank: 0.        0.578091    0x2        402
+[INFO] Attack of byte number 2 done in 0.042047 seconds.
+Best bit: 0 rank: 0.        0.461261    0x32      2787
+[INFO] Attack of byte number 3 done in 0.036135 seconds.
+Best bit: 0 rank: 0.        0.700786    0x2c       421
+[INFO] Attack of byte number 4 done in 0.037413 seconds.
+Best bit: 0 rank: 0.        0.522245    0x31       418
+[INFO] Attack of byte number 5 done in 0.049754 seconds.
+Best bit: 0 rank: 0.        0.500103    0x20       451
+[INFO] Attack of byte number 6 done in 0.032009 seconds.
+Best bit: 0 rank: 7.       -0.394506    0xf        427
+Best bit: 1 rank: 0.       -0.655525    0xf        591
+[INFO] Attack of byte number 7 done in 0.040835 seconds.
+Best bit: 2 rank: 0.       -0.470212    0x7        598
+[INFO] Total attack of file LUT/DES_SBOX done in 0.335672 seconds.
+```
+
+And this one worked, which is the attack we discussed in our paper.
 
 Right now Daredevil doesn't attack yet all key bytes at once automatically so you've to break them one by one. But things will evolve, so expect the instructions and features of the tools to change soon, stay tuned!
