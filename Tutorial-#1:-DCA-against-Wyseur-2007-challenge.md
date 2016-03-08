@@ -32,8 +32,8 @@ objdump -p wbDES |grep -A1 LOAD|grep -B1 "r.x"
 Then, using that information:
 
 ```bash
-valgrind --tool=tracergrind --filter=0x08048000-0x08100000 --output=wbDES.trace ../target/wbDES 11 22 33 44 55 66 77 88
-sqlitetrace wbDES.trace wbDES.db
+valgrind --tool=tracergrind --filter=0x08048000-0x08100000 --output=wbDES.trace ./wbDES 11 22 33 44 55 66 77 88
+sqlitetrace wbDES.trace wbDES.sqlite
 ```
 
 The trace, no matter if you used TracerPIN or TracerGrind, is now in a sqlite database containing all the executed instructions, read and written data and their addresses.
@@ -63,7 +63,7 @@ So just run it:
 ./Tracer2bin.py
 ```
 
-By default the script is using TracerPIN but you can change it to use TracerGrind:
+By default the script is using TracerPIN but you can change it to use TracerGrind if you want to test it:
 
 ```diff
 -TOOL='PIN32'
