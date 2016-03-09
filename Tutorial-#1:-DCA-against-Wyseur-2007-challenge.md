@@ -1,6 +1,8 @@
 This is the first tutorial of a series on white-box practical attacks.  
 It was published a part of a blog post [How to crack a white-box without much effort](https://www.insinuator.net/2016/03/how-to-crack-a-white-box-without-much-effort/) at the occasion of the [Troopers16 talk](https://www.troopers.de/events/troopers16/531_hiding_your_white-box_designs_is_not_enough/).
 
+The corresponding materials are available at https://github.com/SideChannelMarvels/Deadpool/tree/master/wbs_des_wyseur2007
+
 Let's take the white-box challenge that Brecht Wyseur put [online](http://www.whiteboxcrypto.com/challenges.php) in 2007.  
 It's a GNU/Linux command-line binary (a Windows version is available too) called wbDES, which encrypts a single plaintext block with a fixed key:
 
