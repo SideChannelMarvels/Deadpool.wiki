@@ -164,6 +164,42 @@ daredevil -c stack8_w_20_3008.config|egrep "INFO|Best"
 
 Both work equally well on 20 traces with correlations being equal to 1, which means no internal encoding was used in this white-box.
 
+As in the first tutorial we actually conducted a known key analysis and observed the right key candidates were ranked first.
+
+To demonstrate an attack without knowing the key, one can edit e.g. the generated addr8_r_20_5888.config file to comment out the correct key and choose which key byte to break (e.g. bytenum=0 to attack the first one). Run again the attack:
+
+```bash
+daredevil -c addr8_r_20_5888.config
+...
+[ATTACK] Key byte number 0
+[ATTACK] Target bit number 0
+[INFO]	1507328 correlations computed in total.
+[INFO]	Global top 20 correlations.
+               1    0x14       218
+               1    0x14       250
+               1    0x14       186
+               1    0x14       130
+       -0.904534    0xf9      3262
+        0.904534    0xd5      3405
+        0.904534    0xd5      3437
+        0.904534    0x7c      2004
+        0.904534    0x58       759
+       -0.904534    0x50      3263
+        0.904534    0xd5      3357
+       -0.904534    0x84      3286
+        0.904534    0x72      4548
+        0.904534    0xd5      3365
+        0.902671    0x83      3082
+        0.902671    0x83      3090
+        0.902671    0x83      3170
+        0.902671    0x22      3999
+        0.902671    0x9f      3165
+        0.902671    0x22      4007
+...
+```
+
+First byte best candidate is clearly 0x14. With an AES128 encryption it's easy: the first round key *is* the AES key and indeed 0x14 is the first byte of the AES key.
+
 Verification:
 
 ```bash
