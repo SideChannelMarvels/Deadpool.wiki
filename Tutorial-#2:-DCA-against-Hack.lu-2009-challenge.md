@@ -80,7 +80,10 @@ If we count the blocks seen on the left of the image, we see 10 of them! Reassur
 
 This binary is still quite small to trace entirely, nevertheless let's see how we can filter addresses to capture only the useful part.
 
-Zoom on the instructions loop of the AES and find the address range to spy on.  
+Zoom on the instructions loop of the AES and find the address range to spy on.
+
+[[https://github.com/SideChannelMarvels/Deadpool/blob/master/wbs_aes_hacklu2009/traces/visual_trace_instrloop_px.png|alt=Instructions loop]]
+
 `0x401000-0x401243` seems a good one.
 
 https://github.com/SideChannelMarvels/Deadpool/blob/master/wbs_aes_hacklu2009/DCA contains the scripts to perform the acquisition  of a few traces.  
