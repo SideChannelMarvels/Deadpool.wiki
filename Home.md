@@ -8,4 +8,5 @@ Deadpool is a repository of various **public** white-box cryptographic implement
 # Tutorials
 This is a work in progress and more tutorials will be added in the near future.
 
-[[Tutorial #1: DCA against Wyseur 2007 challenge]]
+* [[Tutorial #1: DCA against Wyseur 2007 challenge]]
+* [[Tutorial #2: DCA against Hack.lu 2009 challenge]]
