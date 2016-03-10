@@ -162,7 +162,7 @@ Trying on stack writes gives similar results:
 daredevil -c stack8_w_20_3008.config|egrep "INFO|Best"
 ```
 
-Both work equally well on 20 traces with correlations being equal to 1, which means no internal encoding was used in this white-box.
+Both work equally well on 20 traces with correlations being equal to 1, which means no internal encoding was used in this white-box. It's not so surprising as it was designed as one of the few challenges for a CTF that lasted 48h ;)
 
 As in the first tutorial we actually conducted a known key analysis and observed the right key candidates were ranked first.
 
