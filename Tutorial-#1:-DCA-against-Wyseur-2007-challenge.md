@@ -137,58 +137,68 @@ daredevil -c addr8_r_100_72072.config
 [ATTACK] Target bit number 1
 [ATTACK] Target bit number 2
 [ATTACK] Target bit number 3
-[INFO] Attack of byte number 0 done in 0.445844 seconds.
-Best bit: 0 rank: 0.              -1    0x14      5661
+
+Best 10 candidates for key byte #0 according to sum(abs(bit_correlations)):
+ 0: 0x14  sum: 4         <==
+ 1: 0x2b  sum: 3.58645 
+ 2: 0x30  sum: 3.52682 
+ 3: 0x1a  sum: 3.4982  
+ 4: 0x22  sum: 3.49573 
+ 5: 0x00  sum: 3.49277 
+ 6: 0x36  sum: 3.48577 
+ 7: 0x0d  sum: 3.43495 
+ 8: 0x35  sum: 3.42967 
+ 9: 0x06  sum: 3.42686 
+
+Best 10 candidates for key byte #0 according to highest abs(bit_correlations):
+ 0: 0x14 peak: 1         <==
+ 1: 0x2b peak: 1       
+ 2: 0x30 peak: 1       
+ 3: 0x35 peak: 0.904534
+ 4: 0x36 peak: 0.904534
+ 5: 0x00 peak: 0.904534
+ 6: 0x01 peak: 0.904534
+ 7: 0x02 peak: 0.904534
+ 8: 0x03 peak: 0.904534
+ 9: 0x04 peak: 0.904534
+
+[INFO] Attack of byte number 0 done in 0.242451 seconds.
+Best bit: 0 rank: 0.              -1    0x14    5661
+
 [ATTACK] Key byte number 1
 [ATTACK] Target bit number 0
 [ATTACK] Target bit number 1
 [ATTACK] Target bit number 2
 [ATTACK] Target bit number 3
-[INFO] Attack of byte number 1 done in 0.377872 seconds.
-Best bit: 0 rank: 0.              -1    0x2       4552
-[ATTACK] Key byte number 2
-[ATTACK] Target bit number 0
-[ATTACK] Target bit number 1
-[ATTACK] Target bit number 2
-[ATTACK] Target bit number 3
-[INFO] Attack of byte number 2 done in 0.415788 seconds.
-Best bit: 1 rank: 0.              -1    0x32      5685
-[ATTACK] Key byte number 3
-[ATTACK] Target bit number 0
-[ATTACK] Target bit number 1
-[ATTACK] Target bit number 2
-[ATTACK] Target bit number 3
-[INFO] Attack of byte number 3 done in 0.378048 seconds.
-Best bit: 0 rank: 0.               1    0x2c      2920
-[ATTACK] Key byte number 4
-[ATTACK] Target bit number 0
-[ATTACK] Target bit number 1
-[ATTACK] Target bit number 2
-[ATTACK] Target bit number 3
-[INFO] Attack of byte number 4 done in 0.387388 seconds.
-Best bit: 0 rank: 0.               1    0x31      3140
-[ATTACK] Key byte number 5
-[ATTACK] Target bit number 0
-[ATTACK] Target bit number 1
-[ATTACK] Target bit number 2
-[ATTACK] Target bit number 3
-[INFO] Attack of byte number 5 done in 0.414127 seconds.
-Best bit: 0 rank: 0.               1    0x20      4608
-[ATTACK] Key byte number 6
-[ATTACK] Target bit number 0
-[ATTACK] Target bit number 1
-[ATTACK] Target bit number 2
-[ATTACK] Target bit number 3
-[INFO] Attack of byte number 6 done in 0.369766 seconds.
-Best bit: 0 rank: 0.               1    0xf       3543
-[ATTACK] Key byte number 7
-[ATTACK] Target bit number 0
-[ATTACK] Target bit number 1
-[ATTACK] Target bit number 2
-[ATTACK] Target bit number 3
-[INFO] Attack of byte number 7 done in 0.426797 seconds.
-Best bit: 0 rank: 0.               1    0x7       4642
-[INFO] Total attack of file LUT/DES_SBOX done in 3.221978 seconds.
+
+Best 10 candidates for key byte #1 according to sum(abs(bit_correlations)):
+ 0: 0x02  sum: 3.80178   <==
+ 1: 0x2c  sum: 3.53753 
+ 2: 0x37  sum: 3.52637 
+ 3: 0x2f  sum: 3.52264 
+ 4: 0x13  sum: 3.51584 
+ 5: 0x22  sum: 3.45297 
+ 6: 0x05  sum: 3.43646 
+ 7: 0x09  sum: 3.43646 
+ 8: 0x30  sum: 3.43607 
+ 9: 0x2b  sum: 3.42967 
+
+Best 10 candidates for key byte #1 according to highest abs(bit_correlations):
+ 0: 0x02 peak: 1         <==
+ 1: 0x05 peak: 1       
+ 2: 0x09 peak: 1       
+ 3: 0x22 peak: 1       
+ 4: 0x3e peak: 1       
+ 5: 0x2f peak: 1       
+ 6: 0x2c peak: 1       
+ 7: 0x34 peak: 0.904534
+ 8: 0x37 peak: 0.904534
+ 9: 0x38 peak: 0.904534
+
+[INFO] Attack of byte number 1 done in 0.212039 seconds.
+Best bit: 3 rank: 0.               1    0x02   65620
+
+etc
 ```
 
 Here we already provided the correct DES key in the configuration file and the tool returned the rank of each of the correct 6-bit round key bytes amongst all the key candidates.
@@ -202,37 +212,34 @@ Run again the attack:
 [ATTACK] Computing 1-order correlations...
 [ATTACK] Key byte number 0
 [ATTACK] Target bit number 0
-[INFO]	4612608 correlations computed in total.
-[INFO]	Global top 20 correlations.
-              -1    0x14      5661
-              -1    0x14      7167
-              -1    0x14      7166
-               1    0x14      7135
-              -1    0x14      7133
-               1    0x14      7132
-         -0.9226    0x14      5821
-        0.780625    0x14      7230
-        0.747048    0x14      5662
-        0.706687    0x7       6764
-        0.706687    0x7       4924
-       -0.706687    0x7       4925
-        0.706687    0x7       4926
-        0.706687    0x7       4927
-        0.706687    0x7       6765
-       -0.706687    0x7       6766
-        0.706687    0x7       4990
-        0.706687    0x7       4957
-       -0.679487    0x14      7292
-        0.672838    0x38      3000
+...
+Best 10 candidates for key byte #0 according to sum(abs(bit_correlations)):
+ 0: 0x14  sum: 4       
+ 1: 0x2b  sum: 3.58645 
+ 2: 0x30  sum: 3.52682 
+ 3: 0x1a  sum: 3.4982  
+ 4: 0x22  sum: 3.49573 
+ 5: 0x00  sum: 3.49277 
+ 6: 0x36  sum: 3.48577 
+ 7: 0x0d  sum: 3.43495 
+ 8: 0x35  sum: 3.42967 
+ 9: 0x06  sum: 3.42686 
 
-Rank   Correlation    Key       Sample(s)
-0.              -1    0x14      5661
-1.        0.706687    0x7       4924
-2.        0.672838    0x38      3000
-3.       -0.656432    0x1d      5821
-4.        0.642383    0x36     16828
-5.       -0.628188    0x16     16828
-6.        -0.60969    0x1      48189
+Best 10 candidates for key byte #0 according to highest abs(bit_correlations):
+ 0: 0x14 peak: 1       
+ 1: 0x2b peak: 1       
+ 2: 0x30 peak: 1       
+ 3: 0x35 peak: 0.904534
+ 4: 0x36 peak: 0.904534
+ 5: 0x00 peak: 0.904534
+ 6: 0x01 peak: 0.904534
+ 7: 0x02 peak: 0.904534
+ 8: 0x03 peak: 0.904534
+ 9: 0x04 peak: 0.904534
+
+[INFO] Attack of byte number 0 done in 0.327710 seconds.
+
+[INFO] Total attack of file LUT/DES_SBOX done in 0.335882 seconds.
 ```
 
 The first key byte of the first round key is, according to the tool: 0x14.
