@@ -35,7 +35,7 @@ EOF
 First step is to trace the executable with TracerGrind.
 
 But beware! When an executable is launched via Wine, the Wine server is running in the background and we certainly don't want to instrument the whole Wine server!  
-So, an easy way is to start anotehr process in a separate window and keep it open during the experiments with the crackme.
+So, an easy way is to start another process in a separate window and keep it open during the experiments with the crackme.
 
 ```bash
 wine notepad.exe
@@ -71,7 +71,7 @@ Note that if pixels are too small to get a global idea, you can change their siz
 
 [[https://github.com/SideChannelMarvels/Deadpool/blob/master/wbs_aes_hacklu2009/traces/visual_trace_full_px.png|alt=Full trace, bigger pixels]]
 
-We're looking at an AES128 so we see clearly the rounds. Actually we see only about 9 rounds and not 10. That's because in AS, there is no MixColumn step in the last round.
+We're looking at an AES128 so we see clearly the rounds. Actually we see only about 9 rounds and not 10. That's because in AES, there is no MixColumn step in the last round.
 One pecularity is that the stack got allocated at a very low address range, even before the code section at 0x400000. Let's zoom on the stack on the AES section:
 
 [[https://github.com/SideChannelMarvels/Deadpool/blob/master/wbs_aes_hacklu2009/traces/visual_trace_stack_px.png|alt=Stack trace]]
