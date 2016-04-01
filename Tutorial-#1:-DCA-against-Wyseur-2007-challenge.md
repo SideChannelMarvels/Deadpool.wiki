@@ -1,5 +1,5 @@
 This is the first tutorial of a series on white-box practical attacks.  
-It was published a part of a blog post [How to crack a white-box without much effort](https://www.insinuator.net/2016/03/how-to-crack-a-white-box-without-much-effort/) at the occasion of the [Troopers16 talk](https://www.troopers.de/events/troopers16/531_hiding_your_white-box_designs_is_not_enough/).
+It was published as part of a blog post [How to crack a white-box without much effort](https://www.insinuator.net/2016/03/how-to-crack-a-white-box-without-much-effort/) at the occasion of the [Troopers16 talk](https://www.troopers.de/events/troopers16/531_hiding_your_white-box_designs_is_not_enough/).
 
 The corresponding materials are available at https://github.com/SideChannelMarvels/Deadpool/tree/master/wbs_des_wyseur2007
 
@@ -62,7 +62,7 @@ The configuration is typically limited to: specifying the executable to attack, 
 So just run it:
 
 ```
-./Tracer2bin.py
+./trace_it.py
 00000 F9B247990D90C1F3 -> AE90B8FBD1FC36CD
 00001 0FD6AE2BD86D6178 -> EBA637804BB3417F
 00002 222C10E967C93DFB -> 3130E6D763CB113D
@@ -73,26 +73,17 @@ So just run it:
 etc
 ```
 
-By default the script is using TracerPIN but you can change it to use TracerGrind if you want to test it:
+By default the script is using TracerPIN but you can change it to use TracerGrind if you want to test it, cf commented line in trace_it.sh.
 
-```diff
--TOOL='PIN32'
-+TOOL='VALGRIND32'
-```
-
-The traces will be attacked by our last tool in the [Daredevil repository](https://github.com/SideChannelMarvels/Daredevil). To convert them to a compatible format and generate automatically a configuration file, run:
-
-```
-./bin2daredevil.py
-```
+The traces will be attacked by our last tool in the [Daredevil repository](https://github.com/SideChannelMarvels/Daredevil). 
   
-There is also another script ./bin2trs.py in case you want to import the traces in Riscure Inspector tool.
+It's also possible to save traces in a format comatible with Riscure Inspector tool.
 
 Now traces can be attacked by Daredevil.  
-Here, looking at the `addr8_r_100_72072.*` set, which is the set of `100` traces made of the last byte of the addresses (`addr8`) of the 1-byte data having been read (`r`) from memory (and there were indeed `72072/8` such bytes), we have:
+Here, looking at the `mem_addr1_rw1_100_72080.*` set, which is the set of `100` traces made of the last byte of the addresses (`addr1`) of the 1-byte data having been read from or written to memory (`rw1`). There were indeed `72080` such bytes. We have:
 
 ```
-daredevil -c addr8_r_100_72072.config
+daredevil -c mem_addr1_rw1_100_72080.config
 [CONFIGURATION]
   [GENERAL]
 	Number of threads:	 8
@@ -118,16 +109,16 @@ daredevil -c addr8_r_100_72072.config
 	Traces files:		 1
 	Traces type:		 i
 	Transpose traces:	 True
-	Total number samples:	 72072
+	Total number samples:	 72080
 	Traces:
-	1. addr8_r_100_72072.trace	 [100x72072]
+	1. mem_addr1_rw1_100_72080.trace	 [100x72080]
   [GUESSES]
 	Guesses files:		 1
 	Guesses type:		 u
 	Transpose guesses:	 True
 	Total columns guesses:	 8
 	Guesses:
-		1. addr8_r_100_72072.plain	 [100x8]
+		1. mem_addr1_rw1_100_72080.plain	 [100x8]
 [/CONFIGURATION]
 
 [INFO] Lookup table specified at LUT/DES_SBOX
@@ -204,7 +195,7 @@ etc
 Here we already provided the correct DES key in the configuration file and the tool returned the rank of each of the correct 6-bit round key bytes amongst all the key candidates.
 100 traces are largely enough to rank the correct key bytes in first position (rank=0) and actually about 20 is already enough. Comparatively, we talk about hundreds of thousands of traces when attacking smartcards...
 
-To demonstrate an attack without knowing the key, one can edit the generated `addr8_r_100_72072.config` file to comment out the correct key and choose which 6-bit key byte to break (e.g. bytenum=0 to attack the first DES S-Box).
+To demonstrate an attack without knowing the key, one can edit the generated `mem_addr1_rw1_100_72080.config` file to comment out the correct key and choose which 6-bit key byte to break (e.g. bytenum=0 to attack the first DES S-Box).
 Run again the attack:
 
 ```
@@ -251,10 +242,10 @@ echo 11 22 33 44 55 66 77 88|xxd -r -p|openssl enc -e -des-ecb -nopad -K 3032343
 c403d32e2bc6cfee
 ```
 
-You've maybe notice that `Tracer2bin.py` created also another set of traces `stack8_w_100_3104.*`. Those are the 1-byte data having been written to the stack.
+You've maybe notice that `trace_it.py` created also another set of traces `stack_w1_100_3104.*`. Those are the 1-byte data having been written to the stack.
 
 ```
-daredevil -c stack8_w_100_3104.config
+daredevil -c stack_w1_100_3104.config
 ...
 [INFO] Attack of byte number 0 done in 0.026499 seconds.
 Best bit: 3 rank: 5.       -0.557003    0x14      1669
@@ -266,7 +257,7 @@ etc
 
 Here the attack clearly fails. So there is no obvious correlation between 1-byte values written to the stack and outputs of the DES S-Boxes.
 But you can tell Daredevil to target other bits than the direct output of the S-Boxes.
-E.g. to target the first round output, i.e. the S-Boxes outputs combined with the left part of the cipher input, edit `stack8_w_100_3104.config` and add to the `[General]` section:
+E.g. to target the first round output, i.e. the S-Boxes outputs combined with the left part of the cipher input, edit `stack_w1_100_3104.config` and add to the `[General]` section:
 
 ```
 des_switch=DES_8_64_ROUND
@@ -274,7 +265,7 @@ des_switch=DES_8_64_ROUND
 
 Run again the attack:
 ```
-daredevil -c stack8_w_100_3104.config |egrep "INFO|Best"
+daredevil -c stack_w1_100_3104.config |egrep "INFO|Best"
 [INFO] File LUT/DES_SBOX not found, using /usr/local/share/daredevil/LUT/DES_SBOX instead.
 [INFO] Lookup table specified at LUT/DES_SBOX
 [INFO] Attack of byte number 0 done in 0.054851 seconds.
