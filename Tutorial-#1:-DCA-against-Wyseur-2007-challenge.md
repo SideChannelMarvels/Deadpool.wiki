@@ -257,7 +257,7 @@ etc
 
 Here the attack clearly fails. So there is no obvious correlation between 1-byte values written to the stack and outputs of the DES S-Boxes.
 But you can tell Daredevil to target other bits than the direct output of the S-Boxes.
-E.g. to target the first round output, i.e. the S-Boxes outputs combined with the left part of the cipher input, edit `stack_w1_100_3104.config` and add to the `[General]` section:
+E.g. to target the first round output, i.e. the S-Boxes outputs combined with the left part of the cipher input, edit `stack_w1_100_3104.config` and uncomment:
 
 ```
 des_switch=DES_8_64_ROUND
