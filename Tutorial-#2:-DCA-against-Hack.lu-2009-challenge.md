@@ -115,7 +115,7 @@ Convert them for Daredevil:
 Executing the differential analysis on the converted traces, here on addresses:
 
 ```bash
-daredevil -c addr8_r_20_5888.config|egrep "INFO|Best"
+daredevil -c addr8_r_20_5888.config|egrep "INFO|Best bit"
 [INFO] File LUT/AES_AFTER_SBOX not found, using /usr/local/share/daredevil/LUT/AES_AFTER_SBOX instead.
 [INFO] Lookup table specified at LUT/AES_AFTER_SBOX
 [INFO] Attack of byte number 0 done in 0.117227 seconds.
@@ -159,7 +159,7 @@ Best bit: 1 rank: 0.               1    0x26       139
 Trying on stack writes gives similar results:
 
 ```bash
-daredevil -c stack8_w_20_3008.config|egrep "INFO|Best"
+daredevil -c stack8_w_20_3008.config|egrep "INFO|Best bit"
 ```
 
 Both work equally well on 20 traces with correlations being equal to 1, which means no internal encoding was used in this white-box. It's not so surprising as it was designed as one of the few challenges for a CTF that lasted 48h ;)
