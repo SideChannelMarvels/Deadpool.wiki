@@ -5,6 +5,7 @@ Specificities of this tutorial:
 * Learning how to focus on the interesting address range by observing visually one trace
 * Learning how to reduce the scope of the DPA phase by observing leakage positions and reducing number of traces, for a faster attack
 * Learning how to try other targets than the values after the S-boxes
+* Learning how to go back from the leakages to the corresponding source code lines in the white-box
 
 The corresponding materials are available at https://github.com/SideChannelMarvels/Deadpool/tree/master/wbs_aes_karroumi2010
 
@@ -334,7 +335,6 @@ Where we get for each sample the corresponding event number, followed by informa
 Well here all leaks seem to come from the same line, which is actually:
 
 ```
-OP8XOR()
     OP8XOR(o1, o2, xtb, res);
 ```
 
