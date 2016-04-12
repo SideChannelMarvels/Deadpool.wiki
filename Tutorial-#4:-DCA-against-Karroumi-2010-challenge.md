@@ -81,7 +81,7 @@ def processoutput(output, blocksize):
 filters=[Filter('mem_addr1_rw1', ['R', 'W'], lambda stack_range, addr, size, data: addr < 0x7ffffff68000 and size == 1, lambda addr, size, data: addr & 0xFF, '<B'),
          Filter('mem_data_rw1',  ['R', 'W'], lambda stack_range, addr, size, data: addr < 0x7ffffff68000 and size == 1, lambda addr, size, data: data, '<B')]
 
-T=TracerPIN('../target/main', processinput, processoutput, ARCH.amd64, 16, addr_range='0x4512c0-0x452477', filters=filters, shell=True)
+T=TracerPIN('./main', processinput, processoutput, ARCH.amd64, 16, addr_range='0x4512c0-0x452477', filters=filters, shell=True)
 T.run(2000)
 bin2daredevil(keywords=filters,
               configs={'attack_sbox':   {'algorithm':'AES', 'position':'LUT/AES_AFTER_SBOX',    'correct_key':'0x2b7e151628aed2a6abf7158809cf4f3c'},
@@ -216,3 +216,137 @@ This time a few other bytes were not recovered but we got byte #1!
 So by combining both attacks we managed to recover the full key.
 In  the rare event one byte is not revealed by an attack or the other, try to brute-force it (it's easy by comparing the relative correlation scores if a candidate seems legit or not) or to target other affine transforms than in the original S-box...
 
+
+One step further:  
+In this exercise, for once, we've the source code.
+So let's see how to we can go back to the source and pinpoint the lines where the leaks occur.
+
+From daredevil's reports let's find the best leaks (```grep "rank: 0"```):
+
+```
+Best bit: 0 rank: 0.       -0.292396    0x7e    3203
+Best bit: 0 rank: 0.        0.280328    0x15    2927
+Best bit: 0 rank: 0.        0.739881    0x16    2554
+Best bit: 3 rank: 0.       -0.422051    0x28    2471
+Best bit: 3 rank: 0.       -0.517008    0xae    2104
+Best bit: 0 rank: 0.        0.415916    0xd2    3278
+Best bit: 1 rank: 0.       -0.403762    0xa6    2907
+Best bit: 1 rank: 0.        -0.52469    0xf7    2450
+Best bit: 3 rank: 0.        0.508487    0x88    3297
+Best bit: 4 rank: 0.       -0.271449    0x09    3246
+Best bit: 0 rank: 0.        0.320264    0xcf    2827
+Best bit: 4 rank: 0.       -0.407483    0x2b    2071
+Best bit: 2 rank: 0.        0.317442    0x7e    3219
+Best bit: 5 rank: 0.       -0.288184    0x15    2909
+Best bit: 4 rank: 0.       -0.531342    0x16    2498
+Best bit: 0 rank: 0.       -0.386349    0x28    2463
+Best bit: 0 rank: 0.       -0.295254    0xae    2050
+Best bit: 2 rank: 0.        0.267346    0xd2    3327
+Best bit: 4 rank: 0.       -0.306637    0xa6    2929
+Best bit: 3 rank: 0.        -0.30787    0xab    2854
+Best bit: 2 rank: 0.        0.514181    0xf7    2442
+Best bit: 6 rank: 0.        0.279898    0x15    2119
+Best bit: 2 rank: 0.       -0.583486    0x88    3264
+Best bit: 0 rank: 0.       -0.432023    0x09    3245
+Best bit: 4 rank: 0.       -0.448291    0xcf    2819
+Best bit: 1 rank: 0.       -0.245292    0x4f    2542
+```
+
+Last column is the sample number. We know how we filtered instructions and how we constructed the traces, so we know to which instructions those leaks correspond.
+But that would be more interesting to know the source line.
+
+So, first, recompile ```main``` with debug info activated in ```CMakeLists.txt```:
+
+```diff
+-set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -O2 -std=c++0x")
++set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -g -O2 -std=c++0x")
+```
+
+Let's rename that version ```make_debug``` to avoid confusion.
+
+Check if the targeted function is still at the same addresses or not:
+
+```bash
+nm main -S |grep encdec
+0000000000451150 0000000000004cdd T _ZN5WBAES6encdecER6_W128Bb
+nm main_debug -S |grep encdec
+0000000000451110 0000000000004cdd T _ZN5WBAES6encdecER6_W128Bb
+```
+
+Hmm the function is now 0x40 bytes earlier, so let's adapt the filtering range to 0x451280-0x452437.
+
+There is a function ```sample2event``` to convert a sample number into an instruction and, if debug info is available, a source line. It's based on the special trace ```.info``` that is created when acquiring traces.
+So let's acquire one trace again with ```main_debug``` to get the right addresses.
+But first delete the existing ```.info```:
+
+```bash
+rm *.info
+```
+
+```python
+from deadpool_dca import *
+
+def processinput(iblock, blocksize):
+    return ["--load-tables tables_karroumi_noextenc.tbl --input-files <(echo %0*x|xxd -r -p) --out-file >(xxd -p)" % (2*blocksize, iblock)]
+
+def processoutput(output, blocksize):
+    return int(''.join([x for x in output.split('\n') if len(x)==32][0]), 16)
+
+filters=[Filter('mem_addr1_rw1', ['R', 'W'], lambda stack_range, addr, size, data: addr < 0x7ffffff68000 and size == 1, lambda addr, size, data: addr & 0xFF, '<B')]
+T=TracerPIN('./main_debug', processinput, processoutput, ARCH.amd64, 16, addr_range='0x451280-0x452437', filters=filters, shell=True)
+T.run(1)
+for sample in [3203, 2927, 2554, 2471, 2104, 3278, 2907, 2450, 3297, 3246, 2827, 2071, 3219, 2909, 2498, 2463, 2050, 3327, 2929, 2854, 2442, 2119, 3264, 3245, 2819, 2542]:
+    print sample2event(sample, filters[0], '../target/main_debug')
+```
+
+Result is:
+```
+(401, [('[R]', 817, 4528849, 140736938848444, 1, 1, 'WBAES.h:202 (discriminator 2)')])
+(366, [('[R]', 746, 4529440, 140736938839257, 1, 3, 'WBAES.h:202 (discriminator 2)')])
+(320, [('[R]', 663, 4529532, 140736938827493, 1, 15, 'WBAES.h:202 (discriminator 2)')])
+(309, [('[R]', 651, 4529061, 140736938824847, 1, 15, 'WBAES.h:202 (discriminator 2)')])
+(263, [('[R]', 568, 4529150, 140736938813083, 1, 10, 'WBAES.h:202 (discriminator 2)')])
+(410, [('[R]', 826, 4529260, 140736938850783, 1, 4, 'WBAES.h:202 (discriminator 2)')])
+(364, [('[R]', 743, 4529346, 140736938838897, 1, 7, 'WBAES.h:202 (discriminator 2)')])
+(307, [('[R]', 649, 4528943, 140736938824282, 1, 2, 'WBAES.h:202 (discriminator 2)')])
+(413, [('[R]', 829, 4529422, 140736938851634, 1, 3, 'WBAES.h:202 (discriminator 2)')])
+(406, [('[R]', 822, 4529073, 140736938849295, 1, 5, 'WBAES.h:202 (discriminator 2)')])
+(354, [('[R]', 733, 4528885, 140736938836477, 1, 9, 'WBAES.h:202 (discriminator 2)')])
+(259, [('[R]', 564, 4528943, 140736938812046, 1, 7, 'WBAES.h:202 (discriminator 2)')])
+(403, [('[R]', 819, 4528943, 140736938848926, 1, 2, 'WBAES.h:202 (discriminator 2)')])
+(364, [('[R]', 743, 4529346, 140736938838897, 1, 7, 'WBAES.h:202 (discriminator 2)')])
+(313, [('[R]', 655, 4529190, 140736938825927, 1, 10, 'WBAES.h:202 (discriminator 2)')])
+(308, [('[R]', 650, 4529036, 140736938825080, 1, 0, 'WBAES.h:202 (discriminator 2)')])
+(257, [('[R]', 562, 4528849, 140736938811471, 1, 12, 'WBAES.h:202 (discriminator 2)')])
+(416, [('[R]', 833, 4529532, 140736938851875, 1, 1, 'WBAES.h:202 (discriminator 2)')])
+(367, [('[R]', 747, 4529521, 140736938839954, 1, 8, 'WBAES.h:202 (discriminator 2)')])
+(357, [('[R]', 736, 4529061, 140736938837138, 1, 10, 'WBAES.h:202 (discriminator 2)')])
+(306, [('[R]', 648, 4528885, 140736938824171, 1, 4, 'WBAES.h:202 (discriminator 2)')])
+(265, [('[R]', 570, 4529190, 140736938813690, 1, 2, 'WBAES.h:202 (discriminator 2)')])
+(408, [('[R]', 824, 4529169, 140736938850187, 1, 14, 'WBAES.h:202 (discriminator 2)')])
+(406, [('[R]', 822, 4529073, 140736938849295, 1, 5, 'WBAES.h:202 (discriminator 2)')])
+(353, [('[R]', 732, 4528849, 140736938836169, 1, 10, 'WBAES.h:202 (discriminator 2)')])
+(318, [('[R]', 661, 4529440, 140736938826895, 1, 15, 'WBAES.h:202 (discriminator 2)')])
+```
+
+Where we get for each sample the corresponding event number, followed by informationextracted from the ```.info``` file: memory mode, item, instruction address, memory address, memory size, memory data, and finally the corresponding source line.
+
+Well here all leaks seem to come from the same line, which is actually:
+
+```
+OP8XOR()
+    OP8XOR(o1, o2, xtb, res);
+```
+
+cf https://github.com/ph4r05/Whitebox-crypto-AES/blob/38f1127db2df22c62490f72b846263644c9c3ce8/WBAES.h#L202
+
+It's an inlined macro heavily used in the core of the white-box code, cf https://github.com/ph4r05/Whitebox-crypto-AES/blob/master/WBAES.cpp#L171
+
+This toturial ends here, but if you want to go further, you may e.g. inline yourself the  macro so you'll know which lines of WBAES.cpp leak and from there, two options:
+
+ * Try to fix Karroumi :)
+ * Make a faster attack out of the source code by dumping immediately the address bytes at those lines to a file, which would be far more efficient than using instrumentation on the binary.
+
+So the binary would embed itself a tool to attack other instances of the tables, which is already what happens with the BGE attack embedded in ```main```:
+
+See option ```--bench-bge [=arg(=0)] (=0)     Benchmarking rounds for AES BGE attack```
