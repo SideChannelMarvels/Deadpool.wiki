@@ -340,7 +340,7 @@ Well here all leaks seem to come from the same line, which is actually:
 
 cf https://github.com/ph4r05/Whitebox-crypto-AES/blob/38f1127db2df22c62490f72b846263644c9c3ce8/WBAES.h#L202
 
-It's an inlined macro heavily used in the core of the white-box code, cf https://github.com/ph4r05/Whitebox-crypto-AES/blob/master/WBAES.cpp#L171
+It's an inlined macro heavily used in the core of the white-box code, cf https://github.com/ph4r05/Whitebox-crypto-AES/blob/38f1127db2df22c62490f72b846263644c9c3ce8/WBAES.cpp#L171
 
 This toturial ends here, but if you want to go further, you may e.g. inline yourself the  macro so you'll know which lines of WBAES.cpp leak and from there, two options:
 
