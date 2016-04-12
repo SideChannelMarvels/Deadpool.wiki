@@ -11,7 +11,7 @@ The corresponding materials are available at https://github.com/SideChannelMarve
 
 As there was no real challenge with a Karroumi implementation, we did ours based on the one of Dušan Klinec available at https://github.com/ph4r05/Whitebox-crypto-AES
 
-You can either compile your own, following https://github.com/SideChannelMarvels/Deadpool/wbs_aes_karroumi2010/target/README.md or use the compiled binary
+You can either compile your own, following https://github.com/SideChannelMarvels/Deadpool/blob/master/wbs_aes_karroumi2010/target/README.md or use the compiled binary
 https://github.com/SideChannelMarvels/Deadpool/tree/master/wbs_aes_karroumi2010/target/main
 
 The binary is both a generator of white-box tables and an engine to encrypt/decrypt based on those tables (and a BGE attack tool too ^^, which was the whole point of Dušan to implement Karroumi!).
