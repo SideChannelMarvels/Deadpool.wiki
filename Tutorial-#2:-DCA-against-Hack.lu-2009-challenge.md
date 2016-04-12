@@ -63,7 +63,7 @@ EOF
 sqlitetrace crackme.trace crackme.sqlite
 ```
 
-Fire tracegraph, load the sqlite trace and recale with the Overview zoom.
+Fire tracegraph, load the sqlite trace and rescale with the Overview zoom.
 
 [[https://github.com/SideChannelMarvels/Deadpool/blob/master/wbs_aes_hacklu2009/traces/visual_trace_full.png|alt=Full trace]]
 
