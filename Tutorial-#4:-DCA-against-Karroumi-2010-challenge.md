@@ -347,6 +347,6 @@ This toturial ends here, but if you want to go further, you may e.g. inline your
  * Try to fix Karroumi :)
  * Make a faster attack out of the source code by dumping immediately the address bytes at those lines to a file, which would be far more efficient than using instrumentation on the binary.
 
-So the binary would embed itself a tool to attack other instances of the tables, which is already what happens with the BGE attack embedded in ```main```:
+So the binary would embed itself a tool to attack other instances of the tables, which is already what happens with the BGE attack embedded by Dušan in ```main```:
 
 See option ```--bench-bge [=arg(=0)] (=0)     Benchmarking rounds for AES BGE attack```
