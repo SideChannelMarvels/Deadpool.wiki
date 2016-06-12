@@ -6,3 +6,5 @@ _Jihoon Cho, Kyu Young Choi, and Dukjae Moon._ **Hybrid WBC: Secure and efficien
 
 _Joseph Gan, Roddy Kok, Pankaj Kohli, Yun Ding and Benjamin Mah._ **Using virtual machine protections to enhance whitebox cryptography.** Proceeding SPRO '15 Proceedings of the 1st International Workshop on Software Protection
 Pages 17-23 
+
+_Kunpeng Bai and Chuankun Wu_ **An AES-Like Cipher and Its White-Box Implementation.** The Computer Journal Advance Access published January 6, 2016
