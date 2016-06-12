@@ -12,3 +12,10 @@ This is a work in progress and more tutorials will be added in the near future.
 * [[Tutorial #2: DCA against Hack.lu 2009 challenge]]
 * [[Tutorial #3: DCA against SSTIC 2012 challenge]]
 * [[Tutorial #4: DCA against Karroumi 2010 challenge]]
+
+# Literature
+
+* [[White-box AES literature]]
+* [[White-box DES literature]]
+* [[DCA-related literature]]
+* [[New white-box ciphers literature]]
