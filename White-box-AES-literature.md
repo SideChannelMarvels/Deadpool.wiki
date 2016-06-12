@@ -42,9 +42,9 @@ _Tancrède Lepoint and Matthieu Rivain._
 **Another Nail in the Coffin of White-Box AES Implementations**.
 https://eprint.iacr.org/2013/455
 
-__Chung Hun Baek and Jung Hee Cheon and Hyunsook Hong.__
+_Chung Hun Baek and Jung Hee Cheon and Hyunsook Hong._
 **Analytic Toolbox for White-Box Implementations: Limitation and Perspectives**.
 https://eprint.iacr.org/2014/688
 
-__Yoni De Mulder and Peter Roelse and Bart Preneel.__
+_Yoni De Mulder and Peter Roelse and Bart Preneel._
 **Revisiting the BGE Attack on a White-Box AES Implementation**.
