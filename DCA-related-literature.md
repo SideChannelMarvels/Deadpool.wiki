@@ -1,0 +1,35 @@
+DCA
+---
+
+**Differential Computation Analysis: Hiding your White-Box Designs is Not Enough.**
+_Joppe W. Bos and Charles Hubain and Wil Michiels and Philippe Teuwen._, https://eprint.iacr.org/2015/753
+
+To be published in CHES2016 proceedings.
+
+Presentations:
+[CYBSEC15](https://speakerdeck.com/doegox/hiding-your-white-box-designs-is-not-enough),
+[Troopers16](https://speakerdeck.com/doegox/hiding-your-white-box-designs-is-not-enough-1),
+[SSTIC 2016](https://www.sstic.org/2016/presentation/design_de_cryptographie_white-box_et_a_la_fin_c_est_kerckhoffs_qui_gagne/),
+WhibOx 2016,
+CHES 2016
+
+Citing DCA
+----------
+
+**White-Box Crypto and Smart Cards Friends or Foe?**
+_Brecht Wyseur_, CARDIS 2015
+
+**Chicken or the Egg: Computational Data Attacks or Physical Attacks**
+_Julien Allibert, Benoit Feix, Georges Gagnerot, Ismael Kane, Hugues Thiebeauld and Tiana Razafindralambo_, https://eprint.iacr.org/2015/1086
+
+**Applying Software Protection to White-Box Cryptography.**
+_Michael Wiener_, PPREW-5 Proceedings of the 5th Program Protection and Reverse Engineering Workshop
+
+**In the depth of whitebox cryptography algorithms.**
+_Hugues Thiebeauld_, e-Shard whitepaper, feb 2016.
+
+**Whi­te-Box Cryp­to­gra­phy in the Gray Box - A Hard­ware Im­ple­men­ta­ti­on and its Side Chan­nels**
+_Pas­cal Sas­d­rich, Amir Mo­ra­di and Tim Gü­ney­su_, 23rd In­ter­na­tio­nal Con­fe­rence on Fast Soft­ware En­cryp­ti­on, FSE 2016, Bo­chum, Ger­ma­ny, March 20-23 2016
+
+**Unboxing the White-Box**
+_Eloi Sanfelix_, Blackhat Europe 2015, ICMC16
