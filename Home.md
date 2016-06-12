@@ -18,4 +18,4 @@ This is a work in progress and more tutorials will be added in the near future.
 * [[White-box AES literature]]
 * [[White-box DES literature]]
 * [[DCA-related literature]]
-* [[New white-box ciphers literature]]
+* [[Generalisation and new white-box ciphers literature]]
