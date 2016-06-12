@@ -44,8 +44,8 @@ Fire tracegraph, load the sqlite trace and rescale with the Overview zoom.
 
 [[https://github.com/SideChannelMarvels/Deadpool/blob/master/wbs_aes_karroumi2010/traces/visual_trace_full.png|alt=Full trace]]
 
-The trace is very large but what takes most of the time is theinitialization of the Boost libraries and the loading of the serialized tables.
-But the crypto part we're interesting is the little structure visible on the bottom left.
+The trace is very large but what takes most of the time is the initialization of the Boost libraries and the loading of the serialized tables.
+But the crypto part we're interested in is the little structure visible on the bottom left.
 Zoomed in, it gives:
 
 [[https://github.com/SideChannelMarvels/Deadpool/blob/master/wbs_aes_karroumi2010/traces/visual_trace_AES.png|alt=Trace around AES]]
