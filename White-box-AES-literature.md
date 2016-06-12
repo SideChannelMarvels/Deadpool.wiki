@@ -48,3 +48,5 @@ https://eprint.iacr.org/2014/688
 
 _Yoni De Mulder and Peter Roelse and Bart Preneel._
 **Revisiting the BGE Attack on a White-Box AES Implementation**.
+
+_James A. Muir._ **A Tutorial on White-box AES**. https://eprint.iacr.org/2013/104
