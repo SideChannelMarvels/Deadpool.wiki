@@ -4,7 +4,5 @@ _Seungkwang Lee, Dooho Choi, and Yong-Je Choi._ **Conditional Re-encoding Method
 
 _Jihoon Cho, Kyu Young Choi, and Dukjae Moon._ **Hybrid WBC: Secure and efficient encryption schemes using the White-Box Cryptography**. https://eprint.iacr.org/2015/800
 
-_Joseph Gan, Roddy Kok, Pankaj Kohli, Yun Ding and Benjamin Mah._ **
-Using virtual machine protections to enhance whitebox cryptography.** Proceeding
-SPRO '15 Proceedings of the 1st International Workshop on Software Protection
+_Joseph Gan, Roddy Kok, Pankaj Kohli, Yun Ding and Benjamin Mah._ **Using virtual machine protections to enhance whitebox cryptography.** Proceeding SPRO '15 Proceedings of the 1st International Workshop on Software Protection
 Pages 17-23 
