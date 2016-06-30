@@ -28,8 +28,11 @@ _Michael Wiener_, PPREW-5 Proceedings of the 5th Program Protection and Reverse 
 **In the depth of whitebox cryptography algorithms.**
 _Hugues Thiebeauld_, e-Shard whitepaper, feb 2016.
 
-**Whi­te-Box Cryp­to­gra­phy in the Gray Box - A Hard­ware Im­ple­men­ta­ti­on and its Side Chan­nels**
-_Pas­cal Sas­d­rich, Amir Mo­ra­di and Tim Gü­ney­su_, 23rd In­ter­na­tio­nal Con­fe­rence on Fast Soft­ware En­cryp­ti­on, FSE 2016, Bo­chum, Ger­ma­ny, March 20-23 2016
+**White-Box Cryptography in the Gray Box - A Hardware Implementation and its Side Channels**
+_Pascal Sasdrich, Amir Moradi and Tim Güneysu_, 23rd International Conference on Fast Software Encryption, FSE 2016, Bochum, Germany, March 20-23 2016
 
 **Unboxing the White-Box**
 _Eloi Sanfelix_, Blackhat Europe 2015, ICMC16
+
+**Attacks on White-Box AES**
+_Jean-Gaël Rigot_, Master’s thesis, Czech Technical University in Prague, May 2016

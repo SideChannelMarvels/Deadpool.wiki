@@ -53,3 +53,7 @@ _Yoni De Mulder and Peter Roelse and Bart Preneel_
 
 **A Tutorial on White-box AES**
 _James A. Muir_, https://eprint.iacr.org/2013/104
+
+**A new attempt of white-box AES implementation**
+_Rui Luo, Xuejia Lai, and Rong You_,
+in Security, Pattern Analysis, and Cybernetics (SPAC), 2014 International Conference on. IEEE, 2014
