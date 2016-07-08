@@ -20,6 +20,7 @@
 * DFA on more chals?
 * Publish DCA & DFA against CHES2016 once competition is over
 * Publish plaidctf2013 algebraic attack
+* DCA or DFA against Xiao-Lai
 
 ## Tools
 
@@ -41,7 +42,11 @@
 
 ### Tracers
 
+* check start-stop filter and combine it with static filter
+* add binary DCA format
+* update sqlite db format
 
 ### Misc
 
 * instrumented python vm?
+* trs2daredevil conversion tool
