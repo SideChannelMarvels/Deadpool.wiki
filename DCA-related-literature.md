@@ -45,3 +45,14 @@ _Jean-Gaël Rigot_, Master’s thesis, Czech Technical University in Prague, May
 
 **Side-channel attacks against whitebox cryptography implementations on Android**
 _Michael Eder_, Bachelor's Thesis, Technische Universität München, June 2016
+
+**Security Assessment of Software Security: A Closer Look at White-Box Cryptographic Implementations**
+_Joppe W. Bos and Wil Michiels_, ERCIM News 106, July 2016, [issue (pdf)](http://ercim-news.ercim.eu/images/stories/EN106/EN106-web.pdf)
+
+**Gehärtete white box implementierung 2**
+_Hermann Drexler, Sven Bauer, Jürgen Pulkus_, Giesecke & Devrient Gmbh, WO2016074775 A1, [application](
+https://www.google.com/patents/WO2016074775A1)
+
+ 
+   
+  
