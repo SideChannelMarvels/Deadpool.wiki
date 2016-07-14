@@ -32,13 +32,14 @@
 * Work on start-stop filter
 * Support missing input or output
 
-### DeadpoolDFA
+### DeadpoolDFA & JeanGrey
 
 * Add docstrings!
 * Add DFA via Frida in the framework
 * Dig wide errors regions before crashes regions
 * Don't stop nailing on crash if from goodfault
 * Support DES?
+* Statistical mode with candidates ranking
 
 ### Tracers
 
