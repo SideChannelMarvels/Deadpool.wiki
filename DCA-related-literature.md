@@ -47,7 +47,7 @@ _Jean-Gaël Rigot_, Master’s thesis, Czech Technical University in Prague, May
 _Jakub Klemsa_, Diploma thesis, Czech technical university in Prague, May 2016 [thesis (git)](https://github.com/fakub/DiplomaThesis)
 
 **Side-channel attacks against whitebox cryptography implementations on Android**
-_Michael Eder_, Bachelor's Thesis, Technische Universität München, June 2016
+_Michael Eder_, Bachelor's Thesis, Technische Universität München, June 2016, [thesis (pdf)](https://github.com/edermi/papers/blob/master/Side-channel%20attacks%20against%20white-box%20cryptography%20on%20Android/thesis.pdf)
 
 **Security Assessment of Software Security: A Closer Look at White-Box Cryptographic Implementations**
 _Joppe W. Bos and Wil Michiels_, ERCIM News 106, July 2016, [issue (pdf)](http://ercim-news.ercim.eu/images/stories/EN106/EN106-web.pdf)
