@@ -19,6 +19,9 @@ Citing DCA
 **White-Box Crypto and Smart Cards Friends or Foe?**
 _Brecht Wyseur_, CARDIS 2015
 
+**Unboxing the White-Box**
+_Eloi Sanfelix_, Blackhat Europe 2015, ICMC16
+
 **Chicken or the Egg: Computational Data Attacks or Physical Attacks**
 _Julien Allibert, Benoit Feix, Georges Gagnerot, Ismael Kane, Hugues Thiebeauld and Tiana Razafindralambo_, https://eprint.iacr.org/2015/1086
 
@@ -31,8 +34,8 @@ _Hugues Thiebeauld_, e-Shard whitepaper, feb 2016.
 **White-Box Cryptography in the Gray Box - A Hardware Implementation and its Side Channels**
 _Pascal Sasdrich, Amir Moradi and Tim Güneysu_, 23rd International Conference on Fast Software Encryption, FSE 2016, Bochum, Germany, March 20-23 2016
 
-**Unboxing the White-Box**
-_Eloi Sanfelix_, Blackhat Europe 2015, ICMC16
-
 **Attacks on White-Box AES**
 _Jean-Gaël Rigot_, Master’s thesis, Czech Technical University in Prague, May 2016
+
+**Side-channel attacks against whitebox cryptography implementations on Android**
+_Michael Eder_, Bachelor's Thesis, Technische Universität München, June 2016
