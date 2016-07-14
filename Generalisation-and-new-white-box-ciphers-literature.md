@@ -1,7 +1,7 @@
 **White-Box Cryptography and SPN ciphers. LRC method**
-_Dmitry Schelkunov_,  https://eprint.iacr.org/2010/419
+_Dmitry Schelkunov_,  https://eprint.iacr.org/2010/419.pdf)
 
-**White-Box Security Notions for Symmetric Encryption Schemes.**
+**White-Box Security Notions [paper (pdf)](for Symmetric Encryption Schemes.**
 _Cécile Delerablée and Tancrède Lepoint and Pascal Paillier and Matthieu Rivain_, [paper (pdf)](https://eprint.iacr.org/2013/523.pdf)
 
 **Conditional Re-encoding Method for Cryptanalysis-Resistant White-Box AES**
