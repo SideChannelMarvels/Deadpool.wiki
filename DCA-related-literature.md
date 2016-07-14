@@ -13,10 +13,10 @@ Presentations:
 WhibOx 2016,
 CHES 2016
 
-French translation:
+_A French translation is available:_
 
 **Design de cryptographie white-box : et à la fin, c’est Kerckhoffs qui gagne.**
-_Joppe W. Bos and Charles Hubain and Wil Michiels and Philippe Teuwen._, SSTIC 2016, [paper](https://www.sstic.org/media/SSTIC2016/SSTIC-actes/design_de_cryptographie_white-box_et_a_la_fin_c_es/SSTIC2016-Article-design_de_cryptographie_white-box_et_a_la_fin_c_est_kerckhoffs_qui_gagne-hubain_teuwen_1.pdf) 
+_Joppe W. Bos and Charles Hubain and Wil Michiels and Philippe Teuwen._, SSTIC 2016, [paper (pdf)](https://www.sstic.org/media/SSTIC2016/SSTIC-actes/design_de_cryptographie_white-box_et_a_la_fin_c_es/SSTIC2016-Article-design_de_cryptographie_white-box_et_a_la_fin_c_est_kerckhoffs_qui_gagne-hubain_teuwen_1.pdf) 
 
 Citing DCA
 ----------
