@@ -45,6 +45,7 @@
 * check start-stop filter and combine it with static filter
 * add binary DCA format
 * update sqlite db format
+* TracerPIN & PIN 76991 https://software.intel.com/en-us/articles/pintool-downloads
 
 ### Misc
 
