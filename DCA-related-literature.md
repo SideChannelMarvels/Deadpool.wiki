@@ -43,6 +43,9 @@ _Pascal Sasdrich, Amir Moradi and Tim Güneysu_, 23rd International Conference o
 **Attacks on White-Box AES**
 _Jean-Gaël Rigot_, Master’s thesis, Czech Technical University in Prague, May 2016, [thesis (pdf)](https://dspace.cvut.cz/bitstream/handle/10467/65190/F8-DP-2016-Rigot-Jean-Gael-thesis.pdf)
 
+**Side-Channel Attack Analysis of AES White-Box Schemes**
+_Jakub Klemsa_, Diploma thesis, Czech technical university in Prague, May 2016 [thesis (git)](https://github.com/fakub/DiplomaThesis)
+
 **Side-channel attacks against whitebox cryptography implementations on Android**
 _Michael Eder_, Bachelor's Thesis, Technische Universität München, June 2016
 
@@ -53,6 +56,6 @@ _Joppe W. Bos and Wil Michiels_, ERCIM News 106, July 2016, [issue (pdf)](http:/
 _Hermann Drexler, Sven Bauer, Jürgen Pulkus_, Giesecke & Devrient Gmbh, WO2016074775 A1, [application](
 https://www.google.com/patents/WO2016074775A1)
 
- 
+
    
   
