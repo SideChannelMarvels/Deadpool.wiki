@@ -13,6 +13,11 @@ Presentations:
 WhibOx 2016,
 CHES 2016
 
+French translation:
+
+**Design de cryptographie white-box : et à la fin, c’est Kerckhoffs qui gagne.**
+_Joppe W. Bos and Charles Hubain and Wil Michiels and Philippe Teuwen._, SSTIC 2016, [paper](https://www.sstic.org/media/SSTIC2016/SSTIC-actes/design_de_cryptographie_white-box_et_a_la_fin_c_es/SSTIC2016-Article-design_de_cryptographie_white-box_et_a_la_fin_c_est_kerckhoffs_qui_gagne-hubain_teuwen_1.pdf) 
+
 Citing DCA
 ----------
 
@@ -20,10 +25,10 @@ Citing DCA
 _Brecht Wyseur_, CARDIS 2015
 
 **Unboxing the White-Box**
-_Eloi Sanfelix_, Blackhat Europe 2015, ICMC16
+_Eloi Sanfelix_, Blackhat Europe 2015, ICMC16, [slides (pdf)](https://www.blackhat.com/docs/eu-15/materials/eu-15-Sanfelix-Unboxing-The-White-Box-Practical-Attacks-Against-Obfuscated-Ciphers.pdf), [whitepaper (pdf)](https://www.blackhat.com/docs/eu-15/materials/eu-15-Sanfelix-Unboxing-The-White-Box-Practical-Attacks-Against-Obfuscated-Ciphers-wp.pdf)
 
 **Chicken or the Egg: Computational Data Attacks or Physical Attacks**
-_Julien Allibert, Benoit Feix, Georges Gagnerot, Ismael Kane, Hugues Thiebeauld and Tiana Razafindralambo_, https://eprint.iacr.org/2015/1086
+_Julien Allibert, Benoit Feix, Georges Gagnerot, Ismael Kane, Hugues Thiebeauld and Tiana Razafindralambo_, [paper (pdf)](https://eprint.iacr.org/2015/1086.pdf)
 
 **Applying Software Protection to White-Box Cryptography.**
 _Michael Wiener_, PPREW-5 Proceedings of the 5th Program Protection and Reverse Engineering Workshop
@@ -32,10 +37,10 @@ _Michael Wiener_, PPREW-5 Proceedings of the 5th Program Protection and Reverse 
 _Hugues Thiebeauld_, e-Shard whitepaper, feb 2016.
 
 **White-Box Cryptography in the Gray Box - A Hardware Implementation and its Side Channels**
-_Pascal Sasdrich, Amir Moradi and Tim Güneysu_, 23rd International Conference on Fast Software Encryption, FSE 2016, Bochum, Germany, March 20-23 2016
+_Pascal Sasdrich, Amir Moradi and Tim Güneysu_, 23rd International Conference on Fast Software Encryption, FSE 2016, Bochum, Germany, March 20-23 2016, [paper (pdf)](http://eprint.iacr.org/2016/203.pdf)
 
 **Attacks on White-Box AES**
-_Jean-Gaël Rigot_, Master’s thesis, Czech Technical University in Prague, May 2016
+_Jean-Gaël Rigot_, Master’s thesis, Czech Technical University in Prague, May 2016, [thesis (pdf)](https://dspace.cvut.cz/bitstream/handle/10467/65190/F8-DP-2016-Rigot-Jean-Gael-thesis.pdf)
 
 **Side-channel attacks against whitebox cryptography implementations on Android**
 _Michael Eder_, Bachelor's Thesis, Technische Universität München, June 2016
