@@ -23,3 +23,6 @@ Pages 1058-1069
 
 **White-box attack resistant cipher based on WBAES**
 _Lenka Bačinská_, Diplomová práce FI MU, 2015, [thesis (pdf)](https://is.muni.cz/th/373854/fi_m/thesisBacinska.pdf)
+
+**Efficient and Provable White-Box Primitives**
+_Pierre-Alain Fouque, Pierre Karpman, Paul Kirchner and Brice Minaud_, eprint, [paper (pdf)](https://eprint.iacr.org/2016/642.pdf)
