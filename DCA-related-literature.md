@@ -49,13 +49,15 @@ _Jakub Klemsa_, Diploma thesis, Czech technical university in Prague, May 2016 [
 **Side-channel attacks against whitebox cryptography implementations on Android**
 _Michael Eder_, Bachelor's Thesis, Technische Universität München, June 2016, [thesis (pdf)](https://github.com/edermi/papers/blob/master/Side-channel%20attacks%20against%20white-box%20cryptography%20on%20Android/thesis.pdf)
 
-**Security Assessment of Software Security: A Closer Look at White-Box Cryptographic Implementations**
-_Joppe W. Bos and Wil Michiels_, ERCIM News 106, July 2016, [issue (pdf)](http://ercim-news.ercim.eu/images/stories/EN106/EN106-web.pdf)
-
 **Gehärtete white box implementierung 2**
 _Hermann Drexler, Sven Bauer, Jürgen Pulkus_, Giesecke & Devrient Gmbh, WO2016074775 A1, [application](
 https://www.google.com/patents/WO2016074775A1)
 
+Media articles
+--------------
 
-   
-  
+**Security Assessment of Software Security: A Closer Look at White-Box Cryptographic Implementations**
+_Joppe W. Bos and Wil Michiels_, ERCIM News 106, July 2016, [issue (pdf)](http://ercim-news.ercim.eu/images/stories/EN106/EN106-web.pdf)
+
+**NXP warns cryptographic keys can be hacked**
+_Richard Wilson_, ElectronicsWeekly.com, July 2016, [online](http://www.electronicsweekly.com/news/nxp-warns-cryptographic-keys-can-be-hacked-2016-07/)
