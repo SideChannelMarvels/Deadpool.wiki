@@ -29,7 +29,7 @@ _Brecht Wyseur_, CARDIS 2015
 _Eloi Sanfelix_, Blackhat Europe 2015, ICMC16, [slides (pdf)](https://www.blackhat.com/docs/eu-15/materials/eu-15-Sanfelix-Unboxing-The-White-Box-Practical-Attacks-Against-Obfuscated-Ciphers.pdf), [whitepaper (pdf)](https://www.blackhat.com/docs/eu-15/materials/eu-15-Sanfelix-Unboxing-The-White-Box-Practical-Attacks-Against-Obfuscated-Ciphers-wp.pdf)
 
 **Chicken or the Egg: Computational Data Attacks or Physical Attacks**
-_Julien Allibert, Benoit Feix, Georges Gagnerot, Ismael Kane, Hugues Thiebeauld and Tiana Razafindralambo_, [paper (pdf)](https://eprint.iacr.org/2015/1086.pdf)
+_Julien Allibert, Benoit Feix, Georges Gagnerot, Ismael Kane, Hugues Thiebeauld and Tiana Razafindralambo_, Cryptology ePrint Archive, Report 2015/1086, [paper (pdf)](https://eprint.iacr.org/2015/1086.pdf)
 
 **Applying Software Protection to White-Box Cryptography.**
 _Michael Wiener_, PPREW-5 Proceedings of the 5th Program Protection and Reverse Engineering Workshop
@@ -52,6 +52,9 @@ _Michael Eder_, Bachelor's Thesis, Technische Universität München, June 2016, 
 **Gehärtete white box implementierung 2**
 _Hermann Drexler, Sven Bauer, Jürgen Pulkus_, Giesecke & Devrient Gmbh, WO2016074775 A1, [application](
 https://www.google.com/patents/WO2016074775A1)
+
+**Multilateral White-Box Cryptanalysis - Case study on WB-AES of CHES Challenge 2016**
+_Hyunjin Ahn_, _Dong-Guk Han_, Cryptology ePrint Archive, Report 2016/807, [paper (pdf)](https://eprint.iacr.org/2016/807.pdf)
 
 Media articles
 --------------
