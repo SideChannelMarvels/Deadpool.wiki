@@ -18,7 +18,6 @@
 * Finish DFA on hack.lu2009 via Frida injection (need first support in tool)
 * DFA on Karroumi src?
 * DFA on more chals?
-* Publish DCA & DFA against CHES2016 once competition is over
 * Publish plaidctf2013 algebraic attack
 * DCA or DFA against Xiao-Lai
 
