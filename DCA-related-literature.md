@@ -2,9 +2,9 @@ DCA
 ---
 
 **Differential Computation Analysis: Hiding your White-Box Designs is Not Enough.**
-_Joppe W. Bos and Charles Hubain and Wil Michiels and Philippe Teuwen._, https://eprint.iacr.org/2015/753
+_Joppe W. Bos and Charles Hubain and Wil Michiels and Philippe Teuwen._, CHES 2016, [paper (paywall)](https://link.springer.com/chapter/10.1007%2F978-3-662-53140-2_11)
 
-To be published in CHES2016 proceedings.
+A minor revision is available freely [on ePrint](https://eprint.iacr.org/2015/753).
 
 Presentations:
 [CYBSEC15](https://speakerdeck.com/doegox/hiding-your-white-box-designs-is-not-enough),
