@@ -13,7 +13,7 @@ Presentations:
 [Summer school on real-world crypto and privacy](http://summerschool-croatia.cs.ru.nl/2016/slides/JoppeBos.pdf),
 WhibOx 2016,
 CHES 2016,
-[Microsoft Research](https://www.youtube.com/watch?v=4FLqTRgCeVE)
+[Microsoft Research](https://www.microsoft.com/en-us/research/video/differential-computation-analysis-hiding-your-white-box-designs-is-not-enough/)
 
 _A French translation is available:_
 
