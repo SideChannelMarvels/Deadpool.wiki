@@ -26,3 +26,7 @@ _Lenka Bačinská_, Diplomová práce FI MU, 2015, [thesis (pdf)](https://is.mun
 
 **Efficient and Provable White-Box Primitives**
 _Pierre-Alain Fouque, Pierre Karpman, Paul Kirchner and Brice Minaud_, eprint, [paper (pdf)](https://eprint.iacr.org/2016/642.pdf)
+
+**Discussion on the theoretical results of white-box cryptography**
+_Tingting Lin, Xuejia Lai, Weijia Xue, Geshi Huang_,
+Sci. China Inf. Sci. (2016) 59: 112101. doi:10.1007/s11432-015-5474-8
