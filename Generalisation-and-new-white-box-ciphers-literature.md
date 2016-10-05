@@ -1,3 +1,5 @@
+This is only a partial covering of relatively recent papers.
+
 **White-Box Cryptography and SPN ciphers. LRC method**
 _Dmitry Schelkunov_, [paper (pdf)](https://eprint.iacr.org/2010/419.pdf)
 
