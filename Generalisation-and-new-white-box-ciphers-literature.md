@@ -33,3 +33,7 @@ Sci. China Inf. Sci. (2016) 59: 112101. doi:10.1007/s11432-015-5474-8
 
 **A generic attack against white box implementation of block ciphers**
 _Yin Jia, TingTing Lin and Xuejia Lai_, CITS 2016, DOI: 10.1109/CITS.2016.7546449
+
+**A secure white-box SM4 implementation**
+_Kunpeng Bai and Chuankun Wu_, Security and communication networks, Volume 9, Issue 10
+10 July 2016 pp996–1006, DOI: 10.1002/sec.1394
