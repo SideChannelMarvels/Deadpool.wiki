@@ -30,3 +30,6 @@ _Pierre-Alain Fouque, Pierre Karpman, Paul Kirchner and Brice Minaud_, eprint, [
 **Discussion on the theoretical results of white-box cryptography**
 _Tingting Lin, Xuejia Lai, Weijia Xue, Geshi Huang_,
 Sci. China Inf. Sci. (2016) 59: 112101. doi:10.1007/s11432-015-5474-8
+
+**A generic attack against white box implementation of block ciphers**
+_Yin Jia, TingTing Lin and Xuejia Lai_, CITS 2016, DOI: 10.1109/CITS.2016.7546449
