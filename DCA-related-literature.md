@@ -61,6 +61,9 @@ https://www.google.com/patents/WO2016074775A1)
 **Multilateral White-Box Cryptanalysis - Case study on WB-AES of CHES Challenge 2016**
 _Hyunjin Ahn_, _Dong-Guk Han_, Cryptology ePrint Archive, Report 2016/807, [paper (pdf)](https://eprint.iacr.org/2016/807.pdf)
 
+**White-box Cryptography – New Challenges and Research Directions**
+ECRYPT-CSA whitepaper, [paper (pdf)](http://www.ecrypt.eu.org/csa/documents/D1.3-WhiteboxCrypto-1.0.pdf)
+
 Media articles
 --------------
 
