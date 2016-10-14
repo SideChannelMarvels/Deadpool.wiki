@@ -36,6 +36,16 @@ _A French translation is available:_
 **Design de cryptographie white-box : et à la fin, c’est Kerckhoffs qui gagne.**
 _Joppe W. Bos and Charles Hubain and Wil Michiels and Philippe Teuwen._, SSTIC 2016, [paper (pdf)](https://www.sstic.org/media/SSTIC2016/SSTIC-actes/design_de_cryptographie_white-box_et_a_la_fin_c_es/SSTIC2016-Article-design_de_cryptographie_white-box_et_a_la_fin_c_est_kerckhoffs_qui_gagne-hubain_teuwen_1.pdf) 
 
+```bibtex
+@InProceedings{bos2016design,
+author="Bos, J. W. and Hubain, C. and Michiels, W. and Teuwen, P.",
+title="Design de cryptographie white-box: et {\`a} la fin, c{\textquoteright}est Kerckhoffs qui gagne",
+booktitle="Symposium sur la S{\'e}curit{\'e} des Technologies de l{\textquoteright}Information et des Communications 2016",
+year="2016",
+pages="371--403",
+}
+```
+
 Workshops:
 [ECRYPT-NET Workshop on Cryptography Design for the IoT](https://www.cosic.esat.kuleuven.be/ecrypt_net_iot_workshop_2016/program.shtml#white-box),
 [GreHack 2016](https://grehack.fr/2016/workshop)
