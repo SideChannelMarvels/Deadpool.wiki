@@ -4,6 +4,22 @@ DCA
 **Differential Computation Analysis: Hiding your White-Box Designs is Not Enough.**
 _Joppe W. Bos and Charles Hubain and Wil Michiels and Philippe Teuwen._, CHES 2016, [paper (paywall)](https://link.springer.com/chapter/10.1007%2F978-3-662-53140-2_11)
 
+```bibtex
+@InProceedings{Bos_etal2016,
+    author="Bos, J. W. and Hubain, C. and Michiels, W. and Teuwen, P.",
+    editor="Gierlichs, B. and Poschmann, A. Y.",
+    title="Differential Computation Analysis: Hiding Your White-Box Designs is Not Enough",
+    booktitle="Cryptographic Hardware and Embedded Systems -- CHES~2016",
+    series="Lecture Notes in Computer Science",
+    year="2016",
+    publisher="Springer, Heidelberg, Germany",
+    address="Santa Barbara, CA, USA",
+    volume="9813",
+    pages="215--236",
+    doi="10.1007/978-3-662-53140-2_11",
+}
+```
+
 A minor revision is available freely [on ePrint](https://eprint.iacr.org/2015/753).
 
 Presentations:
