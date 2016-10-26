@@ -24,6 +24,7 @@
 * DFA on more chals?
 * Publish plaidctf2013 algebraic attack
 * DCA or DFA against Xiao-Lai
+* DFA on AES 192 & 256
 
 ## Tools
 
