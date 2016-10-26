@@ -12,6 +12,8 @@
 * https://www.fi.muni.cz/~xsvenda/securefw.html ?
 * look at "Attacks on White-Box AES" by Jean-Gaël Rigot and "A_New_Attempt_of_White-box_AES_Implementation" paper, see if we can create a challenge out of it
 * https://github.com/tsu-iscd/jcrypto ?
+* https://github.com/jeffsaremi/wbaes ?
+* https://github.com/msotoodeh/WhiteBoxCrypto ? http://kryptologik.com/js/DemoKey_encrypt.js
 
 ## Attacks
 
