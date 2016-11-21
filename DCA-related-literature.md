@@ -28,8 +28,9 @@ Presentations:
 [SSTIC 2016](https://www.sstic.org/2016/presentation/design_de_cryptographie_white-box_et_a_la_fin_c_est_kerckhoffs_qui_gagne/),
 [Summer school on real-world crypto and privacy](http://summerschool-croatia.cs.ru.nl/2016/slides/JoppeBos.pdf),
 [WhibOx 2016](https://www.cryptoexperts.com/whibox2016/),
-CHES 2016,
-[Microsoft Research Talks](https://www.microsoft.com/en-us/research/video/differential-computation-analysis-hiding-your-white-box-designs-is-not-enough/)
+[CHES 2016](https://www.youtube.com/watch?v=Zuhapyo7qFQ),
+[Microsoft Research Talks](https://www.microsoft.com/en-us/research/video/differential-computation-analysis-hiding-your-white-box-designs-is-not-enough/), 
+[RWC2017](http://www.realworldcrypto.com/rwc2017)
 
 _A French translation is available:_
 
