@@ -58,7 +58,7 @@ Citing DCA
 _Brecht Wyseur_, CARDIS 2015
 
 **Unboxing the White-Box**
-_Eloi Sanfelix_, Blackhat Europe 2015, ICMC16, [slides (pdf)](https://www.blackhat.com/docs/eu-15/materials/eu-15-Sanfelix-Unboxing-The-White-Box-Practical-Attacks-Against-Obfuscated-Ciphers.pdf), [whitepaper (pdf)](https://www.blackhat.com/docs/eu-15/materials/eu-15-Sanfelix-Unboxing-The-White-Box-Practical-Attacks-Against-Obfuscated-Ciphers-wp.pdf)
+_Eloi Sanfelix, Cristofaro Mune, Job de Haas_, Blackhat Europe 2015, ICMC16, [slides (pdf)](https://www.blackhat.com/docs/eu-15/materials/eu-15-Sanfelix-Unboxing-The-White-Box-Practical-Attacks-Against-Obfuscated-Ciphers.pdf), [whitepaper (pdf)](https://www.blackhat.com/docs/eu-15/materials/eu-15-Sanfelix-Unboxing-The-White-Box-Practical-Attacks-Against-Obfuscated-Ciphers-wp.pdf)
 
 **Chicken or the Egg: Computational Data Attacks or Physical Attacks**
 _Julien Allibert, Benoit Feix, Georges Gagnerot, Ismael Kane, Hugues Thiebeauld and Tiana Razafindralambo_, Cryptology ePrint Archive, Report 2015/1086, [paper (pdf)](https://eprint.iacr.org/2015/1086.pdf)
