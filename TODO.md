@@ -14,7 +14,6 @@
 * https://github.com/tsu-iscd/jcrypto ?
 * https://github.com/jeffsaremi/wbaes ?
 * https://github.com/OpenWhiteBox/AES/tree/master/constructions ?
-* https://github.com/msotoodeh/WhiteBoxCrypto ? http://kryptologik.com/js/DemoKey_encrypt.js
 
 ## Attacks
 
@@ -24,7 +23,6 @@
 * DFA on more chals?
 * Publish plaidctf2013 algebraic attack
 * DCA or DFA against Xiao-Lai
-* DFA on AES 192 & 256
 
 ## Tools
 
