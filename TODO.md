@@ -22,6 +22,7 @@
 * DFA on Karroumi src?
 * DFA on more chals?
 * Publish plaidctf2013 algebraic attack
+* DCA on plaidctf2013 is possible by tracing registers, see https://twitter.com/ceeesb/status/836262298469576706
 * DCA or DFA against Xiao-Lai
 
 ## Tools
