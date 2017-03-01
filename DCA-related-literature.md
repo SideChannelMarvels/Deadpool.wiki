@@ -91,6 +91,9 @@ _Hyunjin Ahn_, _Dong-Guk Han_, Cryptology ePrint Archive, Report 2016/807, [pape
 **White-box Cryptography – New Challenges and Research Directions**
 ECRYPT-CSA whitepaper, [paper (pdf)](http://www.ecrypt.eu.org/csa/documents/D1.3-WhiteboxCrypto-1.0.pdf)
 
+**Analysis of Software Countermeasures for Whitebox Encryption**
+_Subhadeep Banik_, _Andrey Bogdanov_, _Takanori Isobe_, _Martin Bjerregaard Jepsen_, Cryptology ePrint Archive, Report 2017/183, [paper (pdf)](https://eprint.iacr.org/2017/183.pdf)
+
 Media articles
 --------------
 
