@@ -94,6 +94,9 @@ ECRYPT-CSA whitepaper, [paper (pdf)](http://www.ecrypt.eu.org/csa/documents/D1.3
 **Analysis of Software Countermeasures for Whitebox Encryption**
 _Subhadeep Banik_, _Andrey Bogdanov_, _Takanori Isobe_, _Martin Bjerregaard Jepsen_, Cryptology ePrint Archive, Report 2017/183, [paper (pdf)](https://eprint.iacr.org/2017/183.pdf)
 
+**RFA: R-Squared Fitting Analysis Model for Power Attack**
+_An Wang_, _Yu Zhang_, _Liehuang Zhu_, _Weina Tian_, _Rixin Xu_, _Guoshuang Zhang_, Security and Communication Networks, Volume 2017, [provisional paper (pdf)](http://downloads.hindawi.com/journals/scn/aip/5098626.pdf) 
+
 Media articles
 --------------
 
