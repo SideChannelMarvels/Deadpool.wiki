@@ -115,6 +115,10 @@ _Yuan Xiang Gu_, _Harold Johnson_, _Clifford Liem_, _Andrew Wajs_, _Michael J. W
 Proceedings of the 6th Workshop on Software Security, Protection, and Reverse Engineering (SSPREW '16),
 [paper (paywall)](https://dl.acm.org/citation.cfm?id=3015139)
 
+**An ultra-lightweight white-box encryption scheme for securing resource-constrained IoT devices**
+_Yang Shi_, _Wujing Wei_, _Zongjian He_, _Hongfei Fan_, Proceedings of the 32nd Annual Conference on Computer Security Applications (ACSAC '16),
+[paper (paywall)](https://dl.acm.org/citation.cfm?id=2991086)
+
 **Analysis of Software Countermeasures for Whitebox Encryption**
 _Subhadeep Banik_, _Andrey Bogdanov_, _Takanori Isobe_, _Martin Bjerregaard Jepsen_, Cryptology ePrint Archive, Report 2017/183, [paper (pdf)](https://eprint.iacr.org/2017/183.pdf)
 
