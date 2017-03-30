@@ -102,6 +102,10 @@ _Raphael Spreitzer_, _Veelasha Moonsamy_, _Thomas Korak_, _Stefan Mangard_,
 _Nikita Abdullin_, Zeronights 2016,
 [slides](https://www.slideshare.net/NikitaAbdullin/nabdullinbrcrdudark)
 
+**Evolution of White-Box Cryptography**
+_Michael J. Wiener_, WhibOx 2016,
+[slides (pdf)](https://www.cryptoexperts.com/whibox2016/slides-whibox2016/Evolution%20of%20White-Box%20Cryptography.pdf)
+
 **Analysis of Software Countermeasures for Whitebox Encryption**
 _Subhadeep Banik_, _Andrey Bogdanov_, _Takanori Isobe_, _Martin Bjerregaard Jepsen_, Cryptology ePrint Archive, Report 2017/183, [paper (pdf)](https://eprint.iacr.org/2017/183.pdf)
 
