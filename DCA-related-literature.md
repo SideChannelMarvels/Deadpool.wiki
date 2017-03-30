@@ -110,6 +110,11 @@ _Michael J. Wiener_, WhibOx 2016,
 _Andrey Bogdanov_, _Takanori Isobe_, _Elmar Tischhauser_, Asiacrypt 2016,
 [paper (paywall)](https://link.springer.com/chapter/10.1007/978-3-662-53887-6_5)
 
+**White-box cryptography: practical protection on hostile hosts**
+_Yuan Xiang Gu_, _Harold Johnson_, _Clifford Liem_, _Andrew Wajs_, _Michael J. Wiener_,
+Proceedings of the 6th Workshop on Software Security, Protection, and Reverse Engineering (SSPREW '16),
+[paper (paywall)](https://dl.acm.org/citation.cfm?id=3015139)
+
 **Analysis of Software Countermeasures for Whitebox Encryption**
 _Subhadeep Banik_, _Andrey Bogdanov_, _Takanori Isobe_, _Martin Bjerregaard Jepsen_, Cryptology ePrint Archive, Report 2017/183, [paper (pdf)](https://eprint.iacr.org/2017/183.pdf)
 
