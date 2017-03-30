@@ -92,13 +92,21 @@ _Hyunjin Ahn_, _Dong-Guk Han_, Cryptology ePrint Archive, Report 2016/807, [pape
 ECRYPT-CSA whitepaper, [paper (pdf)](http://www.ecrypt.eu.org/csa/documents/D1.3-WhiteboxCrypto-1.0.pdf)
 
 **Attacking White-Box AES Constructions**
-_Brendan McMillion_, _Nick Sullivan_, Proceedings of the 2016 ACM Workshop on Software PROtection, [paper (paywall)](https://dl.acm.org/citation.cfm?id=2995314)
+_Brendan McMillion_, _Nick Sullivan_, Proceedings of the 2016 ACM Workshop on Software PROtection, [paper (pdf)](https://blog.bren2010.io/Attacking%20White-Box%20AES%20Constructions.pdf)
+
+**Systematic Classification of Side-Channel Attacks: A Case Study for Mobile Devices**
+_Raphael Spreitzer_, _Veelasha Moonsamy_, _Thomas Korak_, _Stefan Mangard_, 
+[paper (pdf)](https://arxiv.org/pdf/1611.03748)
 
 **Analysis of Software Countermeasures for Whitebox Encryption**
 _Subhadeep Banik_, _Andrey Bogdanov_, _Takanori Isobe_, _Martin Bjerregaard Jepsen_, Cryptology ePrint Archive, Report 2017/183, [paper (pdf)](https://eprint.iacr.org/2017/183.pdf)
 
 **RFA: R-Squared Fitting Analysis Model for Power Attack**
 _An Wang_, _Yu Zhang_, _Liehuang Zhu_, _Weina Tian_, _Rixin Xu_, _Guoshuang Zhang_, Security and Communication Networks, Volume 2017, [provisional paper (pdf)](http://downloads.hindawi.com/journals/scn/aip/5098626.pdf) 
+
+**Designing and proving an EMV-compliant payment protocol for mobile devices**
+_Véronique Cortier_, _Alicia Filipiak_, _Saïd Gharout_, _Jacques Traoré_,
+2nd IEEE European Symposium on Security and Privacy (EuroSP'17), [paper (pdf)](https://hal.inria.fr/hal-01408584/document)
 
 Media articles
 --------------
