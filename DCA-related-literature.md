@@ -98,6 +98,10 @@ _Brendan McMillion_, _Nick Sullivan_, Proceedings of the 2016 ACM Workshop on So
 _Raphael Spreitzer_, _Veelasha Moonsamy_, _Thomas Korak_, _Stefan Mangard_, 
 [paper (pdf)](https://arxiv.org/pdf/1611.03748)
 
+**Breaking Crypto for Dummies**
+_Nikita Abdullin_, Zeronights 2016,
+[slides](https://www.slideshare.net/NikitaAbdullin/nabdullinbrcrdudark)
+
 **Analysis of Software Countermeasures for Whitebox Encryption**
 _Subhadeep Banik_, _Andrey Bogdanov_, _Takanori Isobe_, _Martin Bjerregaard Jepsen_, Cryptology ePrint Archive, Report 2017/183, [paper (pdf)](https://eprint.iacr.org/2017/183.pdf)
 
