@@ -106,6 +106,10 @@ _Nikita Abdullin_, Zeronights 2016,
 _Michael J. Wiener_, WhibOx 2016,
 [slides (pdf)](https://www.cryptoexperts.com/whibox2016/slides-whibox2016/Evolution%20of%20White-Box%20Cryptography.pdf)
 
+**Towards Practical Whitebox Cryptography: Optimizing Efficiency and Space Hardness**
+_Andrey Bogdanov_, _Takanori Isobe_, _Elmar Tischhauser_, Asiacrypt 2016,
+[paper (paywall)](https://link.springer.com/chapter/10.1007/978-3-662-53887-6_5)
+
 **Analysis of Software Countermeasures for Whitebox Encryption**
 _Subhadeep Banik_, _Andrey Bogdanov_, _Takanori Isobe_, _Martin Bjerregaard Jepsen_, Cryptology ePrint Archive, Report 2017/183, [paper (pdf)](https://eprint.iacr.org/2017/183.pdf)
 
