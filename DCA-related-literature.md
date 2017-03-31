@@ -129,6 +129,9 @@ _An Wang_, _Yu Zhang_, _Liehuang Zhu_, _Weina Tian_, _Rixin Xu_, _Guoshuang Zhan
 _Véronique Cortier_, _Alicia Filipiak_, _Saïd Gharout_, _Jacques Traoré_,
 2nd IEEE European Symposium on Security and Privacy (EuroSP'17), [paper (pdf)](https://hal.inria.fr/hal-01408584/document)
 
+**A Masked White-box Cryptographic Implementation for Protecting against Differential Computation Analysis**
+_Seungkwang Lee_, Cryptology ePrint Archive, Report 2017/267, [paper (pdf)](https://eprint.iacr.org/2017/267.pdf)
+
 Media articles
 --------------
 
