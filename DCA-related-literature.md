@@ -134,7 +134,7 @@ _Seungkwang Lee_, Cryptology ePrint Archive, Report 2017/267, [paper (pdf)](http
 
 **Ecosystems of Trusted Execution Environment on Smartphones - A Potentially Bumpy Road**
 _Assad Umar_, _Raja Naeem Akram_, _Keith Mayes_, _Konstantinos Markantonakis_,
-Third International Conference on Mobile and Secure Services (MobiSecServ), 2017
+Third International Conference on Mobile and Secure Services (MobiSecServ 2017),
 [paper (paywall)](http://ieeexplore.ieee.org/abstract/document/7886559/)
 
 Media articles
