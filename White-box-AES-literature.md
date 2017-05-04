@@ -44,7 +44,7 @@ in Lange et al. [LLL13].
 **Another Nail in the Coffin of White-Box AES Implementations**
 _Tancrède Lepoint and Matthieu Rivain_, https://eprint.iacr.org/2013/455
 
-**Analytic Toolbox for White-Box Implementations: Limitation and Perspectives**
+**Analytic Toolbox for White-Box Implementations: Limitation and Perspectives** aka **White-Box AES Implementation Revisited**
 _Chung Hun Baek and Jung Hee Cheon and Hyunsook Hong_,
 https://eprint.iacr.org/2014/688
 
