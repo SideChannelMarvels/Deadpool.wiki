@@ -140,6 +140,9 @@ Third International Conference on Mobile and Secure Services (MobiSecServ 2017),
 **Obfuscation with Mixed Boolean-Arithmetic Expressions: Reconstruction, Analysis and Simplification Tools**
 _Ninon Eyrolles_, Thèse de doctorat de l'Université Paris-Saclay préparée à Université de Versailles Saint-Quentin-en-Yvelines, [thesis (pdf)](https://blog.quarkslab.com/resources/2017-06-09-nouthese-soutenance/thesis.pdf)
 
+**Use of simulators for side-channel analysis**
+_Nikita Veshchikov_, _Sylvain Guilley_, 2017 IEEE European Symposium on Security and Privacy Workshops (EuroS&PW), [paper (paywall)](http://ieeexplore.ieee.org/abstract/document/7966979/)
+
 Media articles
 --------------
 
