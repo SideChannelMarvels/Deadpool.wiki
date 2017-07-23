@@ -143,6 +143,9 @@ _Ninon Eyrolles_, Thèse de doctorat de l'Université Paris-Saclay préparée à
 **Use of simulators for side-channel analysis**
 _Nikita Veshchikov_, _Sylvain Guilley_, 2017 IEEE European Symposium on Security and Privacy Workshops (EuroS&PW), [paper (paywall)](http://ieeexplore.ieee.org/abstract/document/7966979/)
 
+**Practical attacks on commercial white-box cryptography solutions**
+_Sanghwan Ahn アン・サンファン_, LINE and Intertrust Security Summit 2017 Spring, Tokyo, [presentation](https://www.slideshare.net/linecorp/practical-attacks-on-commercial-whitebox-cryptography-solutions)
+
 Media articles
 --------------
 
