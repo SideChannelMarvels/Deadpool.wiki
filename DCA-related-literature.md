@@ -146,6 +146,9 @@ _Nikita Veshchikov_, _Sylvain Guilley_, 2017 IEEE European Symposium on Security
 **Practical attacks on commercial white-box cryptography solutions**
 _Sanghwan Ahn アン・サンファン_, LINE and Intertrust Security Summit 2017 Spring, Tokyo, [presentation](https://www.slideshare.net/linecorp/practical-attacks-on-commercial-whitebox-cryptography-solutions)
 
+**SCATTER : A New Dimension in Side-Channel**
+_Hugues Thiebeauld_, _Georges Gagnerot_, _Antoine Wurcker_, _Christophe Clavier_, [paper (pdf)](http://eprint.iacr.org/2017/706.pdf)
+
 Media articles
 --------------
 
