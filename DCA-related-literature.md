@@ -149,6 +149,9 @@ _Sanghwan Ahn アン・サンファン_, LINE and Intertrust Security Summit 201
 **SCATTER : A New Dimension in Side-Channel**
 _Hugues Thiebeauld_, _Georges Gagnerot_, _Antoine Wurcker_, _Christophe Clavier_, [paper (pdf)](http://eprint.iacr.org/2017/706.pdf)
 
+**Analysis of Software Countermeasures for Whitebox Encryption**
+_Subhadeep Banik_, _Andrey Bogdanov_, _Takanori Isobe_, _Martin Bjerregaard Jepsen_, [paper (pdf)](https://eprint.iacr.org/2017/183.pdf)
+
 Media articles
 --------------
 
