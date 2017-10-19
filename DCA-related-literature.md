@@ -152,6 +152,10 @@ _Hugues Thiebeauld_, _Georges Gagnerot_, _Antoine Wurcker_, _Christophe Clavier_
 **Analysis of Software Countermeasures for Whitebox Encryption**
 _Subhadeep Banik_, _Andrey Bogdanov_, _Takanori Isobe_, _Martin Bjerregaard Jepsen_, [paper (pdf)](https://eprint.iacr.org/2017/183.pdf)
 
+**Light-weight white-box encryption scheme with random padding for wearable consumer electronic devices**
+_Yang Shi_, _Xiaoping Wang_, _Hongfei Fan_, [paper (paywall)](http://ieeexplore.ieee.org/document/7931969/)
+
+
 Media articles
 --------------
 
