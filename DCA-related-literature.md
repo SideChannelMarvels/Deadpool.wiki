@@ -155,6 +155,8 @@ _Subhadeep Banik_, _Andrey Bogdanov_, _Takanori Isobe_, _Martin Bjerregaard Jeps
 **Light-weight white-box encryption scheme with random padding for wearable consumer electronic devices**
 _Yang Shi_, _Xiaoping Wang_, _Hongfei Fan_, [paper (paywall)](http://ieeexplore.ieee.org/document/7931969/)
 
+**Dronecrypt - An Ultra-Low Energy Cryptographic Framework for Small Aerial Drones**
+_Muslum Ozgur Ozmen_, _Attila A. Yavuz_, [paper (pdf)](https://eprint.iacr.org/2017/1039.pdf)
 
 Media articles
 --------------
