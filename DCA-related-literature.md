@@ -158,6 +158,9 @@ _Yang Shi_, _Xiaoping Wang_, _Hongfei Fan_, [paper (paywall)](http://ieeexplore.
 **Dronecrypt - An Ultra-Low Energy Cryptographic Framework for Small Aerial Drones**
 _Muslum Ozgur Ozmen_, _Attila A. Yavuz_, [paper (pdf)](https://eprint.iacr.org/2017/1039.pdf)
 
+**A Tutorial on Software Obfuscation**
+_Sebastian Banescu_, _Alexander Pretschner_. [paper (paywall)](https://www.sciencedirect.com/science/article/pii/S0065245817300499)
+
 Media articles
 --------------
 
