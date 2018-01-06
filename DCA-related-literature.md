@@ -161,6 +161,9 @@ _Muslum Ozgur Ozmen_, _Attila A. Yavuz_, [paper (pdf)](https://eprint.iacr.org/2
 **A Tutorial on Software Obfuscation**
 _Sebastian Banescu_, _Alexander Pretschner_. [paper (paywall)](https://www.sciencedirect.com/science/article/pii/S0065245817300499)
 
+**A White-Box Cryptographic Implementation for Protecting against Power Analysis**
+_Seungkwang Lee_. [paper (pdf)](https://www.jstage.jst.go.jp/article/transinf/E101.D/1/E101.D_2017EDL8186/_pdf)
+
 Media articles
 --------------
 
