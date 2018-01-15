@@ -164,6 +164,9 @@ _Sebastian Banescu_, _Alexander Pretschner_. [paper (paywall)](https://www.scien
 **A White-Box Cryptographic Implementation for Protecting against Power Analysis**
 _Seungkwang Lee_. [paper (pdf)](https://www.jstage.jst.go.jp/article/transinf/E101.D/1/E101.D_2017EDL8186/_pdf)
 
+**Attacks and Countermeasures for White-box Designs**
+_Alex Biryukov_, _Aleksei Udovenko_, [paper (pdf)](https://eprint.iacr.org/2018/049.pdf)
+
 Media articles
 --------------
 
