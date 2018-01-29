@@ -167,6 +167,9 @@ _Seungkwang Lee_. [paper (pdf)](https://www.jstage.jst.go.jp/article/transinf/E1
 **Attacks and Countermeasures for White-box Designs**
 _Alex Biryukov_, _Aleksei Udovenko_, [paper (pdf)](https://eprint.iacr.org/2018/049.pdf)
 
+**How to Reveal the Secrets of an Obscure White-Box Implementation**
+_Louis Goubin_, _Pascal Paillier_, _Matthieu Rivain_, _Junwei Wang_, [paper (pdf)](https://eprint.iacr.org/2018/098)
+
 Media articles
 --------------
 
