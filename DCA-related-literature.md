@@ -171,7 +171,10 @@ _Seungkwang Lee_. [paper (pdf)](https://www.jstage.jst.go.jp/article/transinf/E1
 _Alex Biryukov_, _Aleksei Udovenko_, [paper (pdf)](https://eprint.iacr.org/2018/049.pdf)
 
 **How to Reveal the Secrets of an Obscure White-Box Implementation**
-_Louis Goubin_, _Pascal Paillier_, _Matthieu Rivain_, _Junwei Wang_, [paper (pdf)](https://eprint.iacr.org/2018/098)
+_Louis Goubin_, _Pascal Paillier_, _Matthieu Rivain_, _Junwei Wang_, [paper (pdf)](https://eprint.iacr.org/2018/098.pdf)
+
+**Towards Fully Automated Analysis of Whiteboxes: Perfect Dimensionality Reduction for Perfect Leakage**
+_Cees-Bart Breunesse_, _Ilya Kizhvatov_, _Ruben Muijrers_, _Albert Spruyt_, [paper (pdf)](https://eprint.iacr.org/2018/095.pdf)
 
 Media articles
 --------------
