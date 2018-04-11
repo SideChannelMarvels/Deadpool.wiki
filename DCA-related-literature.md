@@ -176,6 +176,9 @@ _Louis Goubin_, _Pascal Paillier_, _Matthieu Rivain_, _Junwei Wang_, [paper (pdf
 **Towards Fully Automated Analysis of Whiteboxes: Perfect Dimensionality Reduction for Perfect Leakage**
 _Cees-Bart Breunesse_, _Ilya Kizhvatov_, _Ruben Muijrers_, _Albert Spruyt_, [paper (pdf)](https://eprint.iacr.org/2018/095.pdf)
 
+**Microcontrôleur à flux chiffré d'instructions et de données**
+_Thomas Hiscock_, Thèse de doctorat préparée au sein du CEA LETI et de L’université de Versailles Saint-Quentin en Yvelines, 2017, [thesis (pdf)](https://tel.archives-ouvertes.fr/tel-01736289/document)
+
 Media articles
 --------------
 
