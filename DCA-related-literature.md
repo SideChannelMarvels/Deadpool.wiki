@@ -179,6 +179,9 @@ _Cees-Bart Breunesse_, _Ilya Kizhvatov_, _Ruben Muijrers_, _Albert Spruyt_, [pap
 **Microcontrôleur à flux chiffré d'instructions et de données**
 _Thomas Hiscock_, Thèse de doctorat préparée au sein du CEA LETI et de L’université de Versailles Saint-Quentin en Yvelines, 2017, [thesis (pdf)](https://tel.archives-ouvertes.fr/tel-01736289/document)
 
+**On the Ineffectiveness of Internal Encodings - Revisiting the DCA Attack on White-Box Cryptography**
+_Estuardo Alpirez Bock_, _Chris Brzuska_, _Wil Michiels_, _Alexander Treff_, [paper (pdf)](https://eprint.iacr.org/2018/301.pdf)
+
 Media articles
 --------------
 
