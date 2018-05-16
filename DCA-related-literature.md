@@ -182,6 +182,9 @@ _Thomas Hiscock_, Thèse de doctorat préparée au sein du CEA LETI et de L’un
 **On the Ineffectiveness of Internal Encodings - Revisiting the DCA Attack on White-Box Cryptography**
 _Estuardo Alpirez Bock_, _Chris Brzuska_, _Wil Michiels_, _Alexander Treff_, [paper (pdf)](https://eprint.iacr.org/2018/301.pdf)
 
+**Des attaques en boîte grise pour casser des implémentations cryptographiques en boîte blanche**
+_Philippe Teuwen_, Multi-System and Internet Security Cookbook-MISC 97, mai 2018. (will be freely available online in a few months)
+
 Media articles
 --------------
 
