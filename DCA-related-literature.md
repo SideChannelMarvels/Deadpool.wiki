@@ -204,5 +204,8 @@ Media articles
 **Security Assessment of Software Security: A Closer Look at White-Box Cryptographic Implementations**
 _Joppe W. Bos and Wil Michiels_, ERCIM News 106, July 2016, [issue (pdf)](http://ercim-news.ercim.eu/images/stories/EN106/EN106-web.pdf)
 
+**Security assessment of software security: Why secure sometimes isn’t secure enough**
+NXP blog, 2016, [online](https://blog.nxp.com/security/security-assessment-of-software-security-why-secure-sometimes-isnt-secure-enough)
+
 **NXP warns cryptographic keys can be hacked**
 _Richard Wilson_, ElectronicsWeekly.com, July 2016, [online](http://www.electronicsweekly.com/news/nxp-warns-cryptographic-keys-can-be-hacked-2016-07/)
