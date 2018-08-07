@@ -168,11 +168,11 @@ _Sebastian Banescu_, _Alexander Pretschner_, [paper (paywall)](https://www.scien
 **White-Box Cryptography**
 _Matthieu Rivain_, invited talk at CARDIS 2017, [paper (pdf)](https://link.springer.com/content/pdf/bfm%3A978-3-319-75208-2%2F1.pdf)
 
-**A White-Box Cryptographic Implementation for Protecting against Power Analysis**
-_Seungkwang Lee_. [paper (pdf)](https://www.jstage.jst.go.jp/article/transinf/E101.D/1/E101.D_2017EDL8186/_pdf)
-
 **Discovering Cryptographic Algorithms in Binary Code Through Loop Enumeration**
 _Damjan Buhov_, _Patrick Kochberger_, _Richard Thron_, _Sebastian Schrittwieser_, [paper (paywall)](https://ieeexplore.ieee.org/document/8392623/)
+
+**A White-Box Cryptographic Implementation for Protecting against Power Analysis**
+_Seungkwang Lee_. [paper (pdf)](https://www.jstage.jst.go.jp/article/transinf/E101.D/1/E101.D_2017EDL8186/_pdf)
 
 **Attacks and Countermeasures for White-box Designs**
 _Alex Biryukov_, _Aleksei Udovenko_, [paper (pdf)](https://eprint.iacr.org/2018/049.pdf)
