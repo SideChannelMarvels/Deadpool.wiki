@@ -60,6 +60,10 @@ _Brecht Wyseur_, CARDIS 2015
 **Unboxing the White-Box**
 _Eloi Sanfelix, Cristofaro Mune, Job de Haas_, Blackhat Europe 2015, ICMC16, [slides (pdf)](https://www.blackhat.com/docs/eu-15/materials/eu-15-Sanfelix-Unboxing-The-White-Box-Practical-Attacks-Against-Obfuscated-Ciphers.pdf), [whitepaper (pdf)](https://www.blackhat.com/docs/eu-15/materials/eu-15-Sanfelix-Unboxing-The-White-Box-Practical-Attacks-Against-Obfuscated-Ciphers-wp.pdf)
 
+**The Birth of Cryptographic Obfuscation -- A Survey**
+_Máté Horváth_, _Levente Buttyán_,
+Cryptology ePrint Archive, Report 2015/412, [paper (pdf)](https://eprint.iacr.org/2015/412.pdf)
+
 **Chicken or the Egg: Computational Data Attacks or Physical Attacks**
 _Julien Allibert, Benoit Feix, Georges Gagnerot, Ismael Kane, Hugues Thiebeauld and Tiana Razafindralambo_, Cryptology ePrint Archive, Report 2015/1086, [paper (pdf)](https://eprint.iacr.org/2015/1086.pdf)
 
@@ -167,6 +171,10 @@ _Matthieu Rivain_, invited talk at CARDIS 2017, [paper (pdf)](https://link.sprin
 **A White-Box Cryptographic Implementation for Protecting against Power Analysis**
 _Seungkwang Lee_. [paper (pdf)](https://www.jstage.jst.go.jp/article/transinf/E101.D/1/E101.D_2017EDL8186/_pdf)
 
+**Discovering Cryptographic Algorithms in Binary Code Through Loop Enumeration**
+_Damjan Buhov_, _Patrick Kochberger_, _Richard Thron_, _Sebastian Schrittwieser_, [paper (paywall)] 
+(https://ieeexplore.ieee.org/document/8392623/)
+
 **Attacks and Countermeasures for White-box Designs**
 _Alex Biryukov_, _Aleksei Udovenko_, [paper (pdf)](https://eprint.iacr.org/2018/049.pdf)
 
@@ -187,6 +195,7 @@ _Philippe Teuwen_, Multi-System and Internet Security Cookbook-MISC 97, mai 2018
 
 **Give me your binary, I'll tell you if it leaks**
 _Antoine Bouvet_, _Nicolas Bruneau_, _Adrien Facon_, _Sylvain Guilley_, _Damien Marion_, [paper (paywall)](https://ieeexplore.ieee.org/document/8368582/)
+
 
 Media articles
 --------------
