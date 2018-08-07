@@ -197,8 +197,7 @@ _Philippe Teuwen_, Multi-System and Internet Security Cookbook-MISC 97, mai 2018
 _Antoine Bouvet_, _Nicolas Bruneau_, _Adrien Facon_, _Sylvain Guilley_, _Damien Marion_, [paper (paywall)](https://ieeexplore.ieee.org/document/8368582/)
 
 **Security Evaluation and Improvement of a White-Box SMS4 Implementation Based on Affine Equivalence Algorithm**
-_Tingting Lin_, _Hailun Yan_, _Xuejia Lai_, _Yixin Zhong_, _Yin Jia_, [paper (paywall)]
-(https://academic.oup.com/comjnl/advance-article-abstract/doi/10.1093/comjnl/bxy068/5055352)
+_Tingting Lin_, _Hailun Yan_, _Xuejia Lai_, _Yixin Zhong_, _Yin Jia_, [paper (paywall)](https://academic.oup.com/comjnl/advance-article-abstract/doi/10.1093/comjnl/bxy068/5055352)
 
 Media articles
 --------------
