@@ -198,6 +198,9 @@ _Antoine Bouvet_, _Nicolas Bruneau_, _Adrien Facon_, _Sylvain Guilley_, _Damien 
 **Security Evaluation and Improvement of a White-Box SMS4 Implementation Based on Affine Equivalence Algorithm**
 _Tingting Lin_, _Hailun Yan_, _Xuejia Lai_, _Yixin Zhong_, _Yin Jia_, [paper (paywall)](https://academic.oup.com/comjnl/advance-article-abstract/doi/10.1093/comjnl/bxy068/5055352)
 
+**Minimizing Side-Channel Attack Vulnerability via Schedule Randomization**
+_Nils Vreman_, [thesis (pdf)](http://lup.lub.lu.se/student-papers/record/8955595/file/8955596.pdf)
+
 Media articles
 --------------
 
