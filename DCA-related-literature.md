@@ -204,6 +204,9 @@ _Nils Vreman_, [thesis (pdf)](http://lup.lub.lu.se/student-papers/record/8955595
 **On Recovering Affine Encodings in White-Box Implementations**
 _Patrick Derbez_, _Pierre-Alain Fouque_, _Baptiste Lambin_, _Brice Minaud_, [paper (pdf)](https://tches.iacr.org/index.php/TCHES/article/download/7271/6449/)
 
+**Design and formal analysis of security protocols, an application to electronic voting and mobile payment** 
+_Alicia Filipiak_, [thesis (pdf)](https://tel.archives-ouvertes.fr/tel-01862680/document)
+
 Media articles
 --------------
 
