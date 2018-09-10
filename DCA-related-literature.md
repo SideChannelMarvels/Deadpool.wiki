@@ -201,6 +201,9 @@ _Tingting Lin_, _Hailun Yan_, _Xuejia Lai_, _Yixin Zhong_, _Yin Jia_, [paper (pa
 **Minimizing Side-Channel Attack Vulnerability via Schedule Randomization**
 _Nils Vreman_, [thesis (pdf)](http://lup.lub.lu.se/student-papers/record/8955595/file/8955596.pdf)
 
+**On Recovering Affine Encodings in White-Box Implementations**
+_Patrick Derbez_, _Pierre-Alain Fouque_, _Baptiste Lambin_, _Brice Minaud_, [paper (pdf)](https://tches.iacr.org/index.php/TCHES/article/download/7271/6449/)
+
 Media articles
 --------------
 
