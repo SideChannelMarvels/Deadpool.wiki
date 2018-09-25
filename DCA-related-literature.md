@@ -190,7 +190,7 @@ _Thomas Hiscock_, Thèse de doctorat préparée au sein du CEA LETI et de L’un
 _Estuardo Alpirez Bock_, _Chris Brzuska_, _Wil Michiels_, _Alexander Treff_, [paper (pdf)](https://eprint.iacr.org/2018/301.pdf)
 
 **Des attaques en boîte grise pour casser des implémentations cryptographiques en boîte blanche**
-_Philippe Teuwen_, Multi-System and Internet Security Cookbook-MISC 97, mai 2018. (will be freely available online in a few months)
+_Philippe Teuwen_, Multi-System and Internet Security Cookbook-MISC 97, mai 2018. ([paper (paywall)](https://connect.ed-diamond.com/MISC/MISC-097/Des-attaques-en-boite-grise-pour-casser-des-implementations-cryptographiques-en-boite-blanche), will be freely available in a few months)
 
 **Give me your binary, I'll tell you if it leaks**
 _Antoine Bouvet_, _Nicolas Bruneau_, _Adrien Facon_, _Sylvain Guilley_, _Damien Marion_, [paper (paywall)](https://ieeexplore.ieee.org/document/8368582/)
