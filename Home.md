@@ -14,6 +14,15 @@ This is a work in progress and more tutorials will be added in the near future.
 * [[Tutorial #4: DCA against Karroumi 2010 challenge]]
 * [[Tutorial #5: DCA against OpenWhiteBox AES Chow]]
 
+# Third party software
+
+Useful third party software:
+
+* [Hulk](https://github.com/pgarba/Hulk) is able to bruteforce missing bytes after a DCA attack on AES with his special ability of AES-NI
+* [conditional-reduction](https://github.com/ikizhvatov/conditional-reduction): experiments with sample reduction for DCA, cf https://eprint.iacr.org/2018/095
+* [qscat](https://github.com/FdLSifu/qscat.git): Qt Side Channel Analysis Tool to handle signal traces and more (based on Daredevil)
+* [Jlsca](https://github.com/Riscure/Jlsca): toolbox in Julia to do the computational part (DPA) of a side channel attack
+
 # Literature
 
 * [[White-box AES literature]]
