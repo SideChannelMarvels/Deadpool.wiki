@@ -22,6 +22,8 @@ Useful third party software:
 * [conditional-reduction](https://github.com/ikizhvatov/conditional-reduction): experiments with sample reduction for DCA, cf https://eprint.iacr.org/2018/095
 * [qscat](https://github.com/FdLSifu/qscat.git): Qt Side Channel Analysis Tool to handle signal traces and more (using Daredevil)
 * [Jlsca](https://github.com/Riscure/Jlsca): toolbox in Julia to do the computational part (DPA) of a side channel attack
+* [White-box Algebraic Security](https://github.com/cryptolu/whitebox): PoC for the paper _Attacks and Countermeasures for White-box Designs_, see [[DCA-related literature]] for refs.
+* [On Recovering Affine Encodings in White-Box Implementations](http://wbcheon.gforge.inria.fr/): an implementation of an attack described in the eponymous paper, see [[DCA-related literature]] for refs.
 
 # Literature
 
