@@ -24,6 +24,7 @@ Useful third party software:
 * [Jlsca](https://github.com/Riscure/Jlsca): toolbox in Julia to do the computational part (DPA) of a side channel attack
 * [White-box Algebraic Security](https://github.com/cryptolu/whitebox): PoC for the paper _Attacks and Countermeasures for White-box Designs_, see [[DCA-related literature]] for refs.
 * [On Recovering Affine Encodings in White-Box Implementations](http://wbcheon.gforge.inria.fr/): an implementation of an attack described in the eponymous paper, see [[DCA-related literature]] for refs.
+* [DATA - Differential Address Trace Analysis](https://github.com/Fraunhofer-AISEC/DATA):  DATA reveals address-based side-channel leaks, which account for attacks exploiting caches, TLBs, branch prediction, control channels, and likewise.
 
 # Literature
 
