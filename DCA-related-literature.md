@@ -210,6 +210,9 @@ _Alicia Filipiak_, [thesis (pdf)](https://tel.archives-ouvertes.fr/tel-01862680/
 **Detecting cache-timing vulnerabilities in post-quantum cryptography algorithms**
 _Adrien Facon_, _Sylvain Guilley_, _Matthieu Lec’Hvien_, _Alexander Schaub_, _Youssef Souissi_, [paper (paywall)](https://ieeexplore.ieee.org/document/8494855)
 
+**DATA – Differential Address Trace Analysis: Finding Address-based Side-Channels in Binaries**
+_Samuel Weiser_, _Andreas Zankl_, _Raphael Spreitzer_, _Katja Miller_, _Stefan Mangard_, _Georg Sigl_, [paper (pdf)](https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-weiser.pdf)
+
 Media articles
 --------------
 
