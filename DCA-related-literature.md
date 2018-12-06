@@ -207,6 +207,9 @@ _Patrick Derbez_, _Pierre-Alain Fouque_, _Baptiste Lambin_, _Brice Minaud_, [pap
 **Design and formal analysis of security protocols, an application to electronic voting and mobile payment** 
 _Alicia Filipiak_, [thesis (pdf)](https://tel.archives-ouvertes.fr/tel-01862680/document)
 
+**Detecting cache-timing vulnerabilities in post-quantum cryptography algorithms**
+_Adrien Facon_, _Sylvain Guilley_, _Matthieu Lec’Hvien_, _Alexander Schaub_, _Youssef Souissi_, [paper (paywall)](https://ieeexplore.ieee.org/document/8494855)
+
 Media articles
 --------------
 
