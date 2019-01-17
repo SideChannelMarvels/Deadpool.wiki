@@ -25,6 +25,7 @@ Useful third party software:
 * [White-box Algebraic Security](https://github.com/cryptolu/whitebox): PoC for the paper _Attacks and Countermeasures for White-box Designs_, see [[DCA-related literature]] for refs.
 * [On Recovering Affine Encodings in White-Box Implementations](http://wbcheon.gforge.inria.fr/): an implementation of an attack described in the eponymous paper, see [[DCA-related literature]] for refs.
 * [DATA - Differential Address Trace Analysis](https://github.com/Fraunhofer-AISEC/DATA):  DATA reveals address-based side-channel leaks, which account for attacks exploiting caches, TLBs, branch prediction, control channels, and likewise.
+* [Lascar - Ledger's Advanced Side Channel Analysis Repository](https://github.com/Ledger-Donjon/lascar): From side-channel acquisitions to results management, passing by signal synchronisation, custom attacks, lascar provides classes/functions to solve most of the obstacles an attacker would face, when needed to perform sound, state-of-the-art side-channel analysis.
 
 # Literature
 
