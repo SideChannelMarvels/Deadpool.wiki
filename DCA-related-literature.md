@@ -213,6 +213,9 @@ _Adrien Facon_, _Sylvain Guilley_, _Matthieu Lec’Hvien_, _Alexander Schaub_, _
 **DATA – Differential Address Trace Analysis: Finding Address-based Side-Channels in Binaries**
 _Samuel Weiser_, _Andreas Zankl_, _Raphael Spreitzer_, _Katja Miller_, _Stefan Mangard_, _Georg Sigl_, [paper (pdf)](https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-weiser.pdf)
 
+**Automation of White-Box Cryptography attacks in Android applications**
+_Vı́ctor Sánchez Ballabriga_, [thesis (pdf)](http://openaccess.uoc.edu/webapps/o2/bitstream/10609/87865/1/Automation_of_White_Box_Cryptography_attacks_in_Android_applications.pdf)
+
 Media articles
 --------------
 
