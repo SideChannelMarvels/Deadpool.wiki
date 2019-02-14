@@ -38,14 +38,43 @@ _A French translation is available:_
 _Joppe W. Bos and Charles Hubain and Wil Michiels and Philippe Teuwen._, SSTIC 2016, [paper (pdf)](https://www.sstic.org/media/SSTIC2016/SSTIC-actes/design_de_cryptographie_white-box_et_a_la_fin_c_es/SSTIC2016-Article-design_de_cryptographie_white-box_et_a_la_fin_c_est_kerckhoffs_qui_gagne-hubain_teuwen_1.pdf) 
 
 ```bibtex
-@InProceedings{bos2016design,
-author="Bos, J. W. and Hubain, C. and Michiels, W. and Teuwen, P.",
-title="Design de cryptographie white-box: et {\`a} la fin, c{\textquoteright}est Kerckhoffs qui gagne",
-booktitle="Symposium sur la S{\'e}curit{\'e} des Technologies de l{\textquoteright}Information et des Communications 2016",
-year="2016",
-pages="371--403",
+@InProceedings{Bos_etal2016,
+    author="Bos, J. W. and Hubain, C. and Michiels, W. and Teuwen, P.",
+    editor="Gierlichs, B. and Poschmann, A. Y.",
+    title="Differential Computation Analysis: Hiding Your White-Box Designs is Not Enough",
+    booktitle="Cryptographic Hardware and Embedded Systems -- CHES~2016",
+    series="Lecture Notes in Computer Science",
+    year="2016",
+    publisher="Springer, Heidelberg, Germany",
+    address="Santa Barbara, CA, USA",
+    volume="9813",
+    pages="215--236",
+    doi="10.1007/978-3-662-53140-2_11",
 }
 ```
+A broader version, including DFA, is available:
+
+**White-Box Cryptography: Don’t Forget About Grey-Box Attacks.**
+_Estuardo Alpirez Bock and Joppe W. Bos and Chris Brzuska and Charles Hubain and Wil Michiels and Cristofaro Mune and Eloi Sanfelix Gonzalez and Philippe Teuwen and Alexander Treff_, J Cryptol (2019) [paper (paywall)](https://link.springer.com/article/10.1007/s00145-019-09315-1)
+
+Bibtex *DRAFT*:
+
+```bibtex
+@Article{JC:BBBHMMSTT19,
+  author="Bock, E. A. and Bos, J. W. and Brzuska C. and Hubain, C. and Michiels, W. and Mune C. and Sanfelix Gonzalez E. and Teuwen, P. and Treff A.",
+  title="White-Box Cryptography: Don't Forget About Grey-Box Attacks",
+}
+  pages =        "TBD",
+  volume =       32,
+  month =        apr,
+  publisher =    "Springer, Heidelberg, Germany",
+  year =         2019,
+  journal =      "Journal of Cryptology",
+  number =       2,
+  doi =          "10.1007/s00145-019-09315-1",
+```
+
+A preprint is available freely [on ePrint](https://eprint.iacr.org/2017/355).
 
 Workshops:
 [ECRYPT-NET Workshop on Cryptography Design for the IoT](https://www.cosic.esat.kuleuven.be/ecrypt_net_iot_workshop_2016/program.shtml#white-box),
