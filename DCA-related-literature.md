@@ -243,7 +243,7 @@ _Adrien Facon_, _Sylvain Guilley_, _Matthieu Lec’Hvien_, _Alexander Schaub_, _
 _Samuel Weiser_, _Andreas Zankl_, _Raphael Spreitzer_, _Katja Miller_, _Stefan Mangard_, _Georg Sigl_, [paper (pdf)](https://www.usenix.org/system/files/conference/usenixsecurity18/sec18-weiser.pdf)
 
 **Automation of White-Box Cryptography attacks in Android applications**
-_Vı́ctor Sánchez Ballabriga_, [thesis (pdf)](http://openaccess.uoc.edu/webapps/o2/bitstream/10609/87865/1/Automation_of_White_Box_Cryptography_attacks_in_Android_applications.pdf)
+_Vı́ctor Sánchez Ballabriga_, [thesis (pdf)](http://openaccess.uoc.edu/webapps/o2/bitstream/10609/87865/2/vsanchezbaTFM1218memory.pdf)
 
 **Binary Data Analysis for Source Code Leakage Assessment**
 _Adrien Facon_, _Sylvain Guilley_, _Matthieu Lec’hvien_, _Damien Marion_, _Thomas Perianin_, [paper (paywall)](https://link.springer.com/chapter/10.1007/978-3-030-12942-2_30), also as [pdf](https://www.researchgate.net/profile/Sylvain_Guilley/publication/330893144_Binary_Data_Analysis_for_Source_Code_Leakage_Assessment_11th_International_Conference_SecITC_2018_Bucharest_Romania_November_8-9_2018_Revised_Selected_Papers/links/5c69e675299bf1e3a5af054f/Binary-Data-Analysis-for-Source-Code-Leakage-Assessment-11th-International-Conference-SecITC-2018-Bucharest-Romania-November-8-9-2018-Revised-Selected-Papers.pdf)
