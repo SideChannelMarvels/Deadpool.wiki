@@ -252,7 +252,7 @@ _Adrien Facon_, _Sylvain Guilley_, _Matthieu Lec’hvien_, _Damien Marion_, _Tho
 _Andrey Bogdanov_, _Matthieu Rivain_, _Philip S. Vejre_, _Junwei Wang_, [paper (paywall)](https://link.springer.com/chapter/10.1007/978-3-030-16350-1_8)
 
 **Another Look on Bucketing Attack to Defeat White-Box Implementations**
-_Mohamed Zeyad_, _Houssem Maghrebi, _Davide Alessio_, _Boris Batteux_, [paper (paywall)](https://link.springer.com/chapter/10.1007/978-3-030-16350-1_7)
+_Mohamed Zeyad_, _Houssem Maghrebi_, _Davide Alessio_, _Boris Batteux_, [paper (paywall)](https://link.springer.com/chapter/10.1007/978-3-030-16350-1_7)
 
 Media articles
 --------------
