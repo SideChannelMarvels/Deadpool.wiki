@@ -254,6 +254,9 @@ _Andrey Bogdanov_, _Matthieu Rivain_, _Philip S. Vejre_, _Junwei Wang_, [paper (
 **Another Look on Bucketing Attack to Defeat White-Box Implementations**
 _Mohamed Zeyad_, _Houssem Maghrebi_, _Davide Alessio_, _Boris Batteux_, [paper (paywall)](https://link.springer.com/chapter/10.1007/978-3-030-16350-1_7)
 
+**Attacking Hardware AES with DFA**
+_Yifan Lu_, [paper (pdf)](https://arxiv.org/pdf/1902.08693)
+
 Media articles
 --------------
 
