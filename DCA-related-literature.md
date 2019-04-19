@@ -248,6 +248,9 @@ _Vı́ctor Sánchez Ballabriga_, [thesis (pdf)](http://openaccess.uoc.edu/webapp
 **Binary Data Analysis for Source Code Leakage Assessment**
 _Adrien Facon_, _Sylvain Guilley_, _Matthieu Lec’hvien_, _Damien Marion_, _Thomas Perianin_, [paper (paywall)](https://link.springer.com/chapter/10.1007/978-3-030-12942-2_30), also as [pdf](https://www.researchgate.net/profile/Sylvain_Guilley/publication/330893144_Binary_Data_Analysis_for_Source_Code_Leakage_Assessment_11th_International_Conference_SecITC_2018_Bucharest_Romania_November_8-9_2018_Revised_Selected_Papers/links/5c69e675299bf1e3a5af054f/Binary-Data-Analysis-for-Source-Code-Leakage-Assessment-11th-International-Conference-SecITC-2018-Bucharest-Romania-November-8-9-2018-Revised-Selected-Papers.pdf)
 
+**A Key Leakage Preventive White-box Cryptographic Implementation**
+_Seungkwang Lee_, _Nam-su Jho_, _Myungchul Kim_, [paper (pdf)](https://eprint.iacr.org/2018/1047)
+
 **Higher-Order DCA against Standard Side-Channel Countermeasures**
 _Andrey Bogdanov_, _Matthieu Rivain_, _Philip S. Vejre_, _Junwei Wang_, [paper (paywall)](https://link.springer.com/chapter/10.1007/978-3-030-16350-1_8)
 
