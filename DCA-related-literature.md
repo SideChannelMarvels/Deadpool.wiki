@@ -2,7 +2,8 @@ DCA
 ---
 
 **Differential Computation Analysis: Hiding your White-Box Designs is Not Enough.**
-_Joppe W. Bos and Charles Hubain and Wil Michiels and Philippe Teuwen._, CHES 2016, [paper (paywall)](https://link.springer.com/chapter/10.1007%2F978-3-662-53140-2_11)
+_Joppe W. Bos and Charles Hubain and Wil Michiels and Philippe Teuwen._, CHES 2016, [paper (paywall)](https://link.springer.com/chapter/10.1007%2F978-3-662-53140-2_11) ([c](https://scholar.google.be/scholar?oi=bibs&hl=fr&cites=10953330675606206934))
+
 
 ```bibtex
 @InProceedings{Bos_etal2016,
@@ -19,7 +20,6 @@ _Joppe W. Bos and Charles Hubain and Wil Michiels and Philippe Teuwen._, CHES 20
     doi="10.1007/978-3-662-53140-2_11",
 }
 ```
-
 A minor revision is available freely [on ePrint](https://eprint.iacr.org/2015/753).
 
 Presentations:
@@ -55,7 +55,8 @@ _Joppe W. Bos and Charles Hubain and Wil Michiels and Philippe Teuwen._, SSTIC 2
 A broader version, including DFA, is available:
 
 **White-Box Cryptography: Don’t Forget About Grey-Box Attacks.**
-_Estuardo Alpirez Bock and Joppe W. Bos and Chris Brzuska and Charles Hubain and Wil Michiels and Cristofaro Mune and Eloi Sanfelix Gonzalez and Philippe Teuwen and Alexander Treff_, J Cryptol (2019) [paper (paywall)](https://link.springer.com/article/10.1007/s00145-019-09315-1)
+_Estuardo Alpirez Bock and Joppe W. Bos and Chris Brzuska and Charles Hubain and Wil Michiels and Cristofaro Mune and Eloi Sanfelix Gonzalez and Philippe Teuwen and Alexander Treff_, J Cryptol (2019) [paper (paywall)](https://link.springer.com/article/10.1007/s00145-019-09315-1) ([c](https://scholar.google.be/scholar?oi=bibs&hl=fr&cites=6326824381509585211))
+
 
 Bibtex *DRAFT*:
 
