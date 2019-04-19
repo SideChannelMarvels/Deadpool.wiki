@@ -260,6 +260,10 @@ _Yifan Lu_, [paper (pdf)](https://arxiv.org/pdf/1902.08693)
 **Analysis and Improvement of Differential Computation Attacks against Internally-Encoded White-Box Implementations**
 _Matthieu Rivain_, _Junwei Wang_, [paper (pdf)](https://eprint.iacr.org/2019/076)
 
+**White-Box Cryptography: A Time-Security Trade-Off for the SPNbox Family**
+_Federico Cioschi_, _Nicolò Fornari_, _Andrea Visconti_, [paper (paywall)](https://link.springer.com/chapter/10.1007/978-3-030-11437-4_12) 
+
+
 Media articles
 --------------
 
