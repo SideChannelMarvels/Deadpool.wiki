@@ -251,6 +251,12 @@ _Adrien Facon_, _Sylvain Guilley_, _Matthieu Lec’hvien_, _Damien Marion_, _Tho
 **A Key Leakage Preventive White-box Cryptographic Implementation**
 _Seungkwang Lee_, _Nam-su Jho_, _Myungchul Kim_, [paper (pdf)](https://eprint.iacr.org/2018/1047)
 
+**Algorithmic and Protocol Level Countermeasures to Protect Cryptographic Devices**
+_Fabrizio De Santis_, [thesis (pdf)](https://mediatum.ub.tum.de/download/1382817/1382817.pdf)
+
+**White Box Implementations of Dedicated Ciphers on the ARM NEON Architecture**
+_Ricardo Dahab_, _Julio López_, _Félix Carvalho Rodrigues_, _Hayato Fujii_, _Giuliano Sider_, _Ana Clara Serpa_, [paper (pdf)](http://portaldeconteudo.sbc.org.br/index.php/sbseg/article/view/4264/4195)
+
 **Higher-Order DCA against Standard Side-Channel Countermeasures**
 _Andrey Bogdanov_, _Matthieu Rivain_, _Philip S. Vejre_, _Junwei Wang_, [paper (paywall)](https://link.springer.com/chapter/10.1007/978-3-030-16350-1_8)
 
