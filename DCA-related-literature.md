@@ -257,6 +257,9 @@ _Mohamed Zeyad_, _Houssem Maghrebi_, _Davide Alessio_, _Boris Batteux_, [paper (
 **Attacking Hardware AES with DFA**
 _Yifan Lu_, [paper (pdf)](https://arxiv.org/pdf/1902.08693)
 
+**Analysis and Improvement of Differential Computation Attacks against Internally-Encoded White-Box Implementations**
+_Matthieu Rivain_, _Junwei Wang_, [paper (pdf)](https://eprint.iacr.org/2019/076)
+
 Media articles
 --------------
 
