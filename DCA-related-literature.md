@@ -273,6 +273,8 @@ _Matthieu Rivain_, _Junwei Wang_, [paper (pdf)](https://eprint.iacr.org/2019/076
 **White-Box Cryptography: A Time-Security Trade-Off for the SPNbox Family**
 _Federico Cioschi_, _Nicolò Fornari_, _Andrea Visconti_, [paper (paywall)](https://link.springer.com/chapter/10.1007/978-3-030-11437-4_12) 
 
+**Cache-Timing Attacks Still Threaten IoT Devices**
+_Sofiane Takarabt_, _Alexander Schaub_, _Adrien Facon_, _Sylvain Guilley_, _Laurent Sauvage_, _Youssef Souissi_, _Yves Mathieu_, [paper (paywall)](https://link.springer.com/chapter/10.1007%2F978-3-030-16458-4_2) 
 
 Media articles
 --------------
