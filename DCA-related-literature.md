@@ -276,6 +276,9 @@ _Federico Cioschi_, _Nicolò Fornari_, _Andrea Visconti_, [paper (paywall)](http
 **Cache-Timing Attacks Still Threaten IoT Devices**
 _Sofiane Takarabt_, _Alexander Schaub_, _Adrien Facon_, _Sylvain Guilley_, _Laurent Sauvage_, _Youssef Souissi_, _Yves Mathieu_, [paper (paywall)](https://link.springer.com/chapter/10.1007%2F978-3-030-16458-4_2) 
 
+**White-Box Implementation of Shamir's Identity-based Signature Scheme**
+_Qi Feng_, _Debiao He_, _Huaqun Wang_, _Neeraj Kumar_, _Kim-Kwang_, _Raymond Choo_, [paper (paywall)](White-Box Implementation of Shamir's Identity-Based Signature Scheme)
+
 Media articles
 --------------
 
