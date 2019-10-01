@@ -64,7 +64,6 @@ Bibtex:
 @Article{JC:BBBHMMSTT19,
   author="Bock, E. A. and Bos, J. W. and Brzuska C. and Hubain, C. and Michiels, W. and Mune C. and Sanfelix Gonzalez E. and Teuwen, P. and Treff A.",
   title="White-Box Cryptography: Don't Forget About Grey-Box Attacks",
-}
   pages =        "1095--1143",
   volume =       32,
   month =        oct,
@@ -73,6 +72,7 @@ Bibtex:
   journal =      "Journal of Cryptology",
   number =       4,
   doi =          "10.1007/s00145-019-09315-1",
+}
 ```
 
 A preprint is available freely [on ePrint](https://eprint.iacr.org/2017/355).
