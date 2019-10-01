@@ -58,20 +58,20 @@ A broader version, including DFA, is available:
 _Estuardo Alpirez Bock and Joppe W. Bos and Chris Brzuska and Charles Hubain and Wil Michiels and Cristofaro Mune and Eloi Sanfelix Gonzalez and Philippe Teuwen and Alexander Treff_, J Cryptol (2019) [paper (paywall)](https://link.springer.com/article/10.1007/s00145-019-09315-1) ([c](https://scholar.google.be/scholar?oi=bibs&hl=fr&cites=6326824381509585211))
 
 
-Bibtex *DRAFT*:
+Bibtex:
 
 ```bibtex
 @Article{JC:BBBHMMSTT19,
   author="Bock, E. A. and Bos, J. W. and Brzuska C. and Hubain, C. and Michiels, W. and Mune C. and Sanfelix Gonzalez E. and Teuwen, P. and Treff A.",
   title="White-Box Cryptography: Don't Forget About Grey-Box Attacks",
 }
-  pages =        "TBD",
+  pages =        "1095--1143",
   volume =       32,
-  month =        apr,
+  month =        oct,
   publisher =    "Springer, Heidelberg, Germany",
   year =         2019,
   journal =      "Journal of Cryptology",
-  number =       2,
+  number =       4,
   doi =          "10.1007/s00145-019-09315-1",
 ```
 
