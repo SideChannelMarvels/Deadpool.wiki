@@ -4,7 +4,6 @@ DCA
 **Differential Computation Analysis: Hiding your White-Box Designs is Not Enough.**
 _Joppe W. Bos and Charles Hubain and Wil Michiels and Philippe Teuwen._, CHES 2016, [paper (paywall)](https://link.springer.com/chapter/10.1007%2F978-3-662-53140-2_11) ([c](https://scholar.google.be/scholar?oi=bibs&hl=fr&cites=10953330675606206934))
 
-
 ```bibtex
 @InProceedings{Bos_etal2016,
     author="Bos, J. W. and Hubain, C. and Michiels, W. and Teuwen, P.",
@@ -56,7 +55,6 @@ A broader version, including DFA, is available:
 
 **White-Box Cryptography: Don’t Forget About Grey-Box Attacks.**
 _Estuardo Alpirez Bock and Joppe W. Bos and Chris Brzuska and Charles Hubain and Wil Michiels and Cristofaro Mune and Eloi Sanfelix Gonzalez and Philippe Teuwen and Alexander Treff_, J Cryptol (2019) [paper (paywall)](https://link.springer.com/article/10.1007/s00145-019-09315-1) ([c](https://scholar.google.be/scholar?oi=bibs&hl=fr&cites=6326824381509585211))
-
 
 Bibtex:
 
@@ -277,7 +275,10 @@ _Federico Cioschi_, _Nicolò Fornari_, _Andrea Visconti_, [paper (paywall)](http
 _Sofiane Takarabt_, _Alexander Schaub_, _Adrien Facon_, _Sylvain Guilley_, _Laurent Sauvage_, _Youssef Souissi_, _Yves Mathieu_, [paper (paywall)](https://link.springer.com/chapter/10.1007%2F978-3-030-16458-4_2) 
 
 **White-Box Implementation of Shamir's Identity-based Signature Scheme**
-_Qi Feng_, _Debiao He_, _Huaqun Wang_, _Neeraj Kumar_, _Kim-Kwang_, _Raymond Choo_, [paper (paywall)](White-Box Implementation of Shamir's Identity-Based Signature Scheme)
+_Qi Feng_, _Debiao He_, _Huaqun Wang_, _Neeraj Kumar_, _Kim-Kwang_, _Raymond Choo_, [paper (paywall)](https://ieeexplore.ieee.org/abstract/document/8710266)
+
+**White-Box Implementation of the KMAC Message Authentication Code**
+_Jiqiang Lu_, _Zhigang Zhao_, _Huaqun Guo_, [paper (paywall)](https://link.springer.com/chapter/10.1007/978-3-030-34339-2_14)
 
 Media articles
 --------------
