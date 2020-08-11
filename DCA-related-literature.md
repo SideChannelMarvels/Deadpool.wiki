@@ -280,6 +280,9 @@ _Qi Feng_, _Debiao He_, _Huaqun Wang_, _Neeraj Kumar_, _Kim-Kwang_, _Raymond Cho
 **White-Box Implementation of the KMAC Message Authentication Code**
 _Jiqiang Lu_, _Zhigang Zhao_, _Huaqun Guo_, [paper (paywall)](https://link.springer.com/chapter/10.1007/978-3-030-34339-2_14)
 
+**Doubly Half-Injective PRGs for Incompressible White-Box Cryptography**
+_Estuardo Alpirez Bock_, _Alessandro Amadori_, _Joppe W. Bos_, _Chris Brzuska_, _Wil Michiels_, [paper (pdf)](https://eprint.iacr.org/2019/329.pdf)
+
 **Security Reductions for White-Box Key-Storage in Mobile Payments**
 _Estuardo Alpirez Bock_, _Chris Brzuska_, _Marc Fischlin_, _Christian Janson_, _Wil Michiels_, [paper (pdf)](https://eprint.iacr.org/2019/1014.pdf)
 
