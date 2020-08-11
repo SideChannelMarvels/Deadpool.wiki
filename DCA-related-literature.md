@@ -82,6 +82,8 @@ Workshops:
 Citing DCA
 ----------
 
+### 2015
+
 **White-Box Crypto and Smart Cards Friends or Foe?**
 _Brecht Wyseur_, CARDIS 2015
 
@@ -97,6 +99,8 @@ _Julien Allibert, Benoit Feix, Georges Gagnerot, Ismael Kane, Hugues Thiebeauld 
 
 **Applying Software Protection to White-Box Cryptography.**
 _Michael Wiener_, PPREW-5 Proceedings of the 5th Program Protection and Reverse Engineering Workshop
+
+### 2016
 
 **In the depth of whitebox cryptography algorithms.**
 _Hugues Thiebeauld_, e-Shard whitepaper, feb 2016.
@@ -151,6 +155,8 @@ Proceedings of the 6th Workshop on Software Security, Protection, and Reverse En
 _Yang Shi_, _Wujing Wei_, _Zongjian He_, _Hongfei Fan_, Proceedings of the 32nd Annual Conference on Computer Security Applications (ACSAC '16),
 [paper (paywall)](https://dl.acm.org/citation.cfm?id=2991086)
 
+### 2017
+
 **Analysis of Software Countermeasures for Whitebox Encryption**
 _Subhadeep Banik_, _Andrey Bogdanov_, _Takanori Isobe_, _Martin Bjerregaard Jepsen_, Cryptology ePrint Archive, Report 2017/183, [paper (pdf)](https://eprint.iacr.org/2017/183.pdf)
 
@@ -198,6 +204,8 @@ _Matthieu Rivain_, invited talk at CARDIS 2017, [paper (pdf)](https://link.sprin
 
 **Discovering Cryptographic Algorithms in Binary Code Through Loop Enumeration**
 _Damjan Buhov_, _Patrick Kochberger_, _Richard Thron_, _Sebastian Schrittwieser_, [paper (paywall)](https://ieeexplore.ieee.org/document/8392623/)
+
+### 2018
 
 **A White-Box Cryptographic Implementation for Protecting against Power Analysis**
 _Seungkwang Lee_. [paper (pdf)](https://www.jstage.jst.go.jp/article/transinf/E101.D/1/E101.D_2017EDL8186/_pdf)
@@ -256,6 +264,8 @@ _Fabrizio De Santis_, [thesis (pdf)](https://mediatum.ub.tum.de/download/1382817
 **White Box Implementations of Dedicated Ciphers on the ARM NEON Architecture**
 _Ricardo Dahab_, _Julio López_, _Félix Carvalho Rodrigues_, _Hayato Fujii_, _Giuliano Sider_, _Ana Clara Serpa_, [paper (pdf)](http://portaldeconteudo.sbc.org.br/index.php/sbseg/article/view/4264/4195)
 
+### 2019
+
 **Higher-Order DCA against Standard Side-Channel Countermeasures**
 _Andrey Bogdanov_, _Matthieu Rivain_, _Philip S. Vejre_, _Junwei Wang_, [paper (paywall)](https://link.springer.com/chapter/10.1007/978-3-030-16350-1_8)
 
@@ -288,6 +298,11 @@ _Estuardo Alpirez Bock_, _Chris Brzuska_, _Marc Fischlin_, _Christian Janson_, _
 
 **Security Techniques for Drones**
 _Jongho Won_, [paper (pdf)](https://hammer.figshare.com/articles/Security_techniques_for_drones/8000408/files/14902535.pdf)
+
+**Side-Channel Analysis of Chaos-Based Substitution Box Structures**
+_MŞ Açikkapi_, _F Özkaynak_, _AB Özer_, [paper (pdf)](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=8732990)
+
+### 2020
 
 **On the Security Goals of White-Box Cryptography**
 _Estuardo Alpirez Bock_, _Alessandro Amadori_, _Chris Brzuska_, _Wil Michiels_, [paper (pdf)](https://eprint.iacr.org/2020/104.pdf)
