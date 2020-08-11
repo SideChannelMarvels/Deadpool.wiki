@@ -203,7 +203,14 @@ _Sebastian Banescu_, _Alexander Pretschner_, [paper (paywall)](https://www.scien
 _Matthieu Rivain_, invited talk at CARDIS 2017, [paper (pdf)](https://link.springer.com/content/pdf/bfm%3A978-3-319-75208-2%2F1.pdf)
 
 **Discovering Cryptographic Algorithms in Binary Code Through Loop Enumeration**
-_Damjan Buhov_, _Patrick Kochberger_, _Richard Thron_, _Sebastian Schrittwieser_, [paper (paywall)](https://ieeexplore.ieee.org/document/8392623/)
+_Damjan Buhov_, _Patrick Kochberger_, _Richard Thron_, _Sebastian Schritt
+wieser_, [paper (paywall)](https://ieeexplore.ieee.org/document/8392623/)
+
+**White-box Implementation of Stream Cipher**
+_Kazuhide Fukushima_, _Seira Hidano_, _Shinsaku Kiyomoto_, [paper (pdf)](https://www.scitepress.org/papers/2017/61152/61152.pdf)
+
+**Differential Fault Analysis of White-box Cryptographic Implementations**
+_Benjamin Chidozie Ezepue_, [paper (pdf)](https://pure.tue.nl/ws/files/88828381/1035230_B._Ezepue_Thesis_PublicVersion.pdf)
 
 ### 2018
 
@@ -335,6 +342,9 @@ _Jongho Won_, _Seung-Hyun Seo_, _Elisa Bertino_, [paper (paywall)](https://ieeex
 **A DFA Attack on White-Box Implementations of AES with External Encodings**
 _Alessandro Amadori_, _Wil Michiels_, _Peter Roelse_, [paper (paywall)](https://link.springer.com/chapter/10.1007/978-3-030-38471-5_24)
 
+**A Light-Weight White-Box Encryption Scheme for Securing Distributed Embedded Devices**
+_Yang Shi_, _Wujing Wei_, _Hongfei Fan_, _Man Ho Au_, _Xiapu Luo_, [paper (paywall)](https://ieeexplore.ieee.org/abstract/document/8675491)
+
 ### 2020
 
 **On the Security Goals of White-Box Cryptography**
@@ -367,6 +377,8 @@ _Samuel Weiser_, [paper (pdf)](https://pure.tugraz.at/ws/portalfiles/portal/2868
 **Differential Power Analysis of the Picnic Signature Scheme**
 _Tim Gellersen_, _Okan Seker_, _Thomas Eisenbarth_, [paper (pdf)](https://eprint.iacr.org/2020/267.pdf)
 
+**A White-Box Masking Scheme Resisting Computational and Algebraic Attacks**
+_Okan Seker_, _Thomas Eisenbarth_, _Maciej Liskiewicz_, [paper (pdf)](https://eprint.iacr.org/2020/443.pdf)
 
 Media articles
 --------------
