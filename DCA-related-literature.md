@@ -380,6 +380,9 @@ _Tim Gellersen_, _Okan Seker_, _Thomas Eisenbarth_, [paper (pdf)](https://eprint
 **A White-Box Masking Scheme Resisting Computational and Algebraic Attacks**
 _Okan Seker_, _Thomas Eisenbarth_, _Maciej Liskiewicz_, [paper (pdf)](https://eprint.iacr.org/2020/443.pdf)
 
+**Improvement on a Masked White-Box Cryptographic Implementation**
+_Seungkwang Lee_, _Myungchul Kim_, [paper (pdf)](https://www.researchgate.net/publication/341318668_Improvement_on_a_Masked_White-box_Cryptographic_Implementation/fulltext/5eba986b92851cd50dab928b/Improvement-on-a-Masked-White-box-Cryptographic-Implementation.pdf)
+
 Media articles
 --------------
 
