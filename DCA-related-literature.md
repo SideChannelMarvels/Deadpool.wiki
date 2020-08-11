@@ -286,6 +286,9 @@ _Estuardo Alpirez Bock_, _Alessandro Amadori_, _Joppe W. Bos_, _Chris Brzuska_, 
 **Security Reductions for White-Box Key-Storage in Mobile Payments**
 _Estuardo Alpirez Bock_, _Chris Brzuska_, _Marc Fischlin_, _Christian Janson_, _Wil Michiels_, [paper (pdf)](https://eprint.iacr.org/2019/1014.pdf)
 
+**Security Techniques for Drones**
+_Jongho Won_, [paper (pdf)](https://hammer.figshare.com/articles/Security_techniques_for_drones/8000408/files/14902535.pdf)
+
 **On the Security Goals of White-Box Cryptography**
 _Estuardo Alpirez Bock_, _Alessandro Amadori_, _Chris Brzuska_, _Wil Michiels_, [paper (pdf)](https://eprint.iacr.org/2020/104.pdf)
 
