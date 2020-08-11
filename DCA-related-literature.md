@@ -345,6 +345,9 @@ _Alessandro Amadori_, _Wil Michiels_, _Peter Roelse_, [paper (paywall)](https://
 **A Light-Weight White-Box Encryption Scheme for Securing Distributed Embedded Devices**
 _Yang Shi_, _Wujing Wei_, _Hongfei Fan_, _Man Ho Au_, _Xiapu Luo_, [paper (paywall)](https://ieeexplore.ieee.org/abstract/document/8675491)
 
+**Fast white-box implementations of dedicated ciphers on the ARMv8 architecture**
+_Félix Carvalho Rodrigues_, _Hayato Fujii_, _Ana Clara Zoppi Serpa_, _Giuliano Sider_, _Ricardo Dahab_, _Julio López_, [paper (paywall)](https://link.springer.com/chapter/10.1007/978-3-030-30530-7_17), [slides (pdf)](https://latincrypt2019.cryptojedi.org/slides/latincrypt2019-felix-carvalho-rodrigues.pdf)
+
 ### 2020
 
 **On the Security Goals of White-Box Cryptography**
@@ -382,6 +385,12 @@ _Okan Seker_, _Thomas Eisenbarth_, _Maciej Liskiewicz_, [paper (pdf)](https://ep
 
 **Improvement on a Masked White-Box Cryptographic Implementation**
 _Seungkwang Lee_, _Myungchul Kim_, [paper (pdf)](https://www.researchgate.net/publication/341318668_Improvement_on_a_Masked_White-box_Cryptographic_Implementation/fulltext/5eba986b92851cd50dab928b/Improvement-on-a-Masked-White-box-Cryptographic-Implementation.pdf)
+
+**The Blob: provable incompressibility and traceability in the whitebox model**
+_Boris Skoric_, _Wil Michiels_, [paper (pdf)](https://arxiv.org/pdf/2004.04457)
+
+**Security Assessment of White-Box Design Submissions of the CHES 2017 CTF Challenge**
+_Estuardo Alpirez Bock_, _Alexander Treff_, [paper (pdf)](https://eprint.iacr.org/2020/342.pdf)
 
 Media articles
 --------------
