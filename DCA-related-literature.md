@@ -311,6 +311,9 @@ _Tingting Lin_, _Hailun Yan_, _Xuejia Lai_, _Weidong Qiu_, [paper (pdf)](https:/
 **How to Sign with White-boxed AES**
 _Marc Fischlin_, _Helene Haagh_, [paper (paywall)](https://link.springer.com/chapter/10.1007/978-3-030-30530-7_13), [slides (pdf)](https://latincrypt2019.cryptojedi.org/slides/latincrypt2019-marc-fischlin.pdf)
 
+**Optimization of core components of block ciphers**
+_Baptiste Lambin_, [paper (pdf)](https://tel.archives-ouvertes.fr/tel-02380098/document)
+
 ### 2020
 
 **On the Security Goals of White-Box Cryptography**
