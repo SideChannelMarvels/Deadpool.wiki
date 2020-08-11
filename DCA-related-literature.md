@@ -313,7 +313,7 @@ _Estuardo Alpirez Bock_, _Chris Brzuska_, _Marc Fischlin_, _Christian Janson_, _
 _Jongho Won_, [paper (pdf)](https://hammer.figshare.com/articles/Security_techniques_for_drones/8000408/files/14902535.pdf)
 
 **Side-Channel Analysis of Chaos-Based Substitution Box Structures**
-_MŞ Açikkapi_, _F Özkaynak_, _AB Özer_, [paper (pdf)](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=8732990)
+_Mehmet Şahi̇n Açikkapi_, _Fati̇h Özkaynak_, _Ahmet Bedri̇ Özer_, [paper (pdf)](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=8732990)
 
 **Measuring Performances of a White-Box Approach in the IoT Context**
 _Daniele Giacomo_, _Vittorio Albricci_, _Michela Ceria_, _Federico Cioschi_, _Nicolò Fornari_, _Arvin Shakiba_, _Andrea Visconti_, [paper (pdf)](https://www.mdpi.com/2073-8994/11/8/1000/pdf)
