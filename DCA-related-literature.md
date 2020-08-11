@@ -305,6 +305,9 @@ _MŞ Açikkapi_, _F Özkaynak_, _AB Özer_, [paper (pdf)](https://ieeexplore.iee
 **Measuring Performances of a White-Box Approach in the IoT Context**
 _Daniele Giacomo_, _Vittorio Albricci_, _Michela Ceria_, _Federico Cioschi_, _Nicolò Fornari_, _Arvin Shakiba_, _Andrea Visconti_, [paper (pdf)](https://www.mdpi.com/2073-8994/11/8/1000/pdf)
 
+**Several Methods for Constructing White-box Solutions**
+_Tingting Lin_, _Hailun Yan_, _Xuejia Lai_, _Weidong Qiu_, [paper (pdf)](https://iopscience.iop.org/article/10.1088/1742-6596/1288/1/012005/pdf)
+
 ### 2020
 
 **On the Security Goals of White-Box Cryptography**
