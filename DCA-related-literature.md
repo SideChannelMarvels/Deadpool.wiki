@@ -314,6 +314,12 @@ _Marc Fischlin_, _Helene Haagh_, [paper (paywall)](https://link.springer.com/cha
 **Optimization of core components of block ciphers**
 _Baptiste Lambin_, [paper (pdf)](https://tel.archives-ouvertes.fr/tel-02380098/document)
 
+**Revisiting Higher-Order Computational Attacks against White-Box Implementations**
+_Houssem Maghrebi_, _Davide Alessio_, [paper (pdf)](https://eprint.iacr.org/2019/1405.pdf)
+
+**A Secure White Box Implementation of AES Against First Order DCA**
+_Ana Clara Zoppi Serpa_, _Giuliano Sider_, _Hayato Fujii_, _Felix Carvalho Rodrigues_, _Ricardo Dahab_, _Julio Lopez_, [paper (pdf)](https://sbseg2019.ime.usp.br/anais/194695.pdf)
+
 ### 2020
 
 **On the Security Goals of White-Box Cryptography**
