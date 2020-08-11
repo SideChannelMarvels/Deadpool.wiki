@@ -267,6 +267,9 @@ _Ricardo Dahab_, _Julio López_, _Félix Carvalho Rodrigues_, _Hayato Fujii_, _G
 **On the Linear Transformation in White-Box Cryptography**
 _Seungkwang Lee_, _Nam-Su Jho_, _Myungchul Kim_, [paper (pdf)](https://eprint.iacr.org/2018/1047.pdf)
 
+**Conception et analyse formelle de protocoles de sécurité, une application au vote électronique et au paiement mobile**
+_Alicia Filipiak_, [paper (pdf, French)](http://docnum.univ-lorraine.fr/public/DDOC_T_2018_0039_FILIPIAK.pdf)
+
 ### 2019
 
 **Higher-Order DCA against Standard Side-Channel Countermeasures**
