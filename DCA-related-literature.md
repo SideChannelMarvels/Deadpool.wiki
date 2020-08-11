@@ -349,6 +349,9 @@ _姚思_, _陈杰_, [paper (pdf, Chinese)](http://www.jcr.cacrnet.org.cn/CN/arti
 **Toward an Asymmetric White-Box Proposal**
 _Lucas Barthelemy_, [paper (pdf)](https://eprint.iacr.org/2020/893.pdf)
 
+**Enclave Security and Address-based Side Channels**
+_Samuel Weiser_, [paper (pdf)](https://pure.tugraz.at/ws/portalfiles/portal/28681121/Weiser_thesis_pure.pdf)
+
 Media articles
 --------------
 
