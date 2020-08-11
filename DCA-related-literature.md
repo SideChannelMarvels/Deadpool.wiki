@@ -264,6 +264,9 @@ _Fabrizio De Santis_, [thesis (pdf)](https://mediatum.ub.tum.de/download/1382817
 **White Box Implementations of Dedicated Ciphers on the ARM NEON Architecture**
 _Ricardo Dahab_, _Julio López_, _Félix Carvalho Rodrigues_, _Hayato Fujii_, _Giuliano Sider_, _Ana Clara Serpa_, [paper (pdf)](http://portaldeconteudo.sbc.org.br/index.php/sbseg/article/view/4264/4195)
 
+**On the Linear Transformation in White-Box Cryptography**
+_Seungkwang Lee_, _Nam-Su Jho_, _Myungchul Kim_, [paper (pdf)](https://eprint.iacr.org/2018/1047.pdf)
+
 ### 2019
 
 **Higher-Order DCA against Standard Side-Channel Countermeasures**
@@ -323,6 +326,12 @@ _Ana Clara Zoppi Serpa_, _Giuliano Sider_, _Hayato Fujii_, _Felix Carvalho Rodri
 **Randomly perturbing the bytecode of white box cryptography implementations in an attempt to mitigate side-channel attacks**
 _Alexander Koski_, [paper (pdf)](https://www.diva-portal.org/smash/get/diva2:1433736/FULLTEXT01.pdf)
 
+**A Secure Shuffling Mechanism for White-Box Attack-Resistant Unmanned Vehicles**
+_Jongho Won_, _Seung-Hyun Seo_, _Elisa Bertino_, [paper (paywall)](https://ieeexplore.ieee.org/abstract/document/8658144)
+
+**A DFA Attack on White-Box Implementations of AES with External Encodings**
+_Alessandro Amadori_, _Wil Michiels_, _Peter Roelse_, [paper (paywall)](https://link.springer.com/chapter/10.1007/978-3-030-38471-5_24)
+
 ### 2020
 
 **On the Security Goals of White-Box Cryptography**
@@ -351,6 +360,10 @@ _Lucas Barthelemy_, [paper (pdf)](https://eprint.iacr.org/2020/893.pdf)
 
 **Enclave Security and Address-based Side Channels**
 _Samuel Weiser_, [paper (pdf)](https://pure.tugraz.at/ws/portalfiles/portal/28681121/Weiser_thesis_pure.pdf)
+
+**Differential Power Analysis of the Picnic Signature Scheme**
+_Tim Gellersen_, _Okan Seker_, _Thomas Eisenbarth_, [paper (pdf)](https://eprint.iacr.org/2020/267.pdf)
+
 
 Media articles
 --------------
