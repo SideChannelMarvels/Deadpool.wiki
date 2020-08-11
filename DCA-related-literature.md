@@ -320,6 +320,9 @@ _Houssem Maghrebi_, _Davide Alessio_, [paper (pdf)](https://eprint.iacr.org/2019
 **A Secure White Box Implementation of AES Against First Order DCA**
 _Ana Clara Zoppi Serpa_, _Giuliano Sider_, _Hayato Fujii_, _Felix Carvalho Rodrigues_, _Ricardo Dahab_, _Julio Lopez_, [paper (pdf)](https://sbseg2019.ime.usp.br/anais/194695.pdf)
 
+**Randomly perturbing the bytecode of white box cryptography implementations in an attempt to mitigate side-channel attacks**
+_Alexander Koski_, [paper (pdf)](https://www.diva-portal.org/smash/get/diva2:1433736/FULLTEXT01.pdf)
+
 ### 2020
 
 **On the Security Goals of White-Box Cryptography**
@@ -327,6 +330,18 @@ _Estuardo Alpirez Bock_, _Alessandro Amadori_, _Chris Brzuska_, _Wil Michiels_, 
 
 **Defeating State-of-the-Art White-Box Countermeasures with Advanced Gray-Box Attacks**
 _Louis Goubin_, _Matthieu Rivain_, _Junwei Wang_, [paper (pdf)](https://eprint.iacr.org/2020/413.pdf)
+
+**New Higher-Order Differential Computation Analysis on Masked White-Box AES**
+_Yechan Lee_, _Sunghyun Jin_, _Hanbit Kim_, _HeeSeok Kim_, _Seokhie Hong_, [paper (pdf, Korean)](https://www.koreascience.or.kr/article/JAKO202011161395977.pdf)
+
+**Exploiting Linearity in White-Box AES with Differential Computation Analysis**
+_Jakub Klemsa_, _Martin Novotný_, [paper (paywall)](https://link.springer.com/chapter/10.1007/978-3-030-52243-8_29)
+
+**Microarchitecture Online Template Attacks**
+_Alejandro Cabrera Aldaya_, _Billy Bob Brumley_, [paper (pdf)](https://arxiv.org/pdf/2007.05337.pdf)
+
+**一种 NoisyRounds 保护的白盒 AES 实现及其差分故障分析**
+_孙涛_，_唐国俊_，_吴昕锴_, _毛振宁_, _龚征_, [paper (pdf, Chinese)](http://www.jcr.cacrnet.org.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=396)
 
 Media articles
 --------------
