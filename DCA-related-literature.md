@@ -343,6 +343,12 @@ _Alejandro Cabrera Aldaya_, _Billy Bob Brumley_, [paper (pdf)](https://arxiv.org
 **一种 NoisyRounds 保护的白盒 AES 实现及其差分故障分析**
 _孙涛_，_唐国俊_，_吴昕锴_, _毛振宁_, _龚征_, [paper (pdf, Chinese)](http://www.jcr.cacrnet.org.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=396)
 
+**SM4 算法的一种新型白盒实现**
+_姚思_, _陈杰_, [paper (pdf, Chinese)](http://www.jcr.cacrnet.org.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=397)
+
+**Toward an Asymmetric White-Box Proposal**
+_Lucas Barthelemy_, [paper (pdf)](https://eprint.iacr.org/2020/893.pdf)
+
 Media articles
 --------------
 
