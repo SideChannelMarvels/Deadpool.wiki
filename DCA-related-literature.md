@@ -308,6 +308,9 @@ _Daniele Giacomo_, _Vittorio Albricci_, _Michela Ceria_, _Federico Cioschi_, _Ni
 **Several Methods for Constructing White-box Solutions**
 _Tingting Lin_, _Hailun Yan_, _Xuejia Lai_, _Weidong Qiu_, [paper (pdf)](https://iopscience.iop.org/article/10.1088/1742-6596/1288/1/012005/pdf)
 
+**How to Sign with White-boxed AES**
+_Marc Fischlin_, _Helene Haagh_, [paper (paywall)](https://link.springer.com/chapter/10.1007/978-3-030-30530-7_13), [slides (pdf)](https://latincrypt2019.cryptojedi.org/slides/latincrypt2019-marc-fischlin.pdf)
+
 ### 2020
 
 **On the Security Goals of White-Box Cryptography**
