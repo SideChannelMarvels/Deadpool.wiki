@@ -401,6 +401,9 @@ _Sandra Rasoamiaramanana_, [thesis (pdf)](https://hal.univ-lorraine.fr/tel-02949
 **Cryptographic Obfuscation -- A Survey**
 _Máté Horváth_, _Levente Buttyán_, [book (paywall)](https://link.springer.com/book/10.1007%2F978-3-319-98041-6)
 
+**HMAC and "Secure Preferences": Revisiting Chromium-Based Browsers Security**
+_Pablo Picazo-Sanchez_, _Gerardo Schneider_, _Andrei Sabelfeld_, [paper (paywall)](https://link.springer.com/chapter/10.1007%2F978-3-030-65411-5_6)
+
 ### 2021
 
 **Dummy Shuffling against Algebraic Attacks in White-box Implementations**
