@@ -398,6 +398,9 @@ _Estuardo Alpirez Bock_, _Alexander Treff_, [paper (pdf)](https://eprint.iacr.or
 **Design of white-box encryption schemes for mobile applications security**
 _Sandra Rasoamiaramanana_, [thesis (pdf)](https://hal.univ-lorraine.fr/tel-02949394/document)
 
+**Cryptographic Obfuscation -- A Survey**
+_Máté Horváth_, _Levente Buttyán_, [book (paywall)](https://link.springer.com/book/10.1007%2F978-3-319-98041-6)
+
 ### 2021
 
 **Dummy Shuffling against Algebraic Attacks in White-box Implementations**
