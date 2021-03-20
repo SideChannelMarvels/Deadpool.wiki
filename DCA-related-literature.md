@@ -280,6 +280,9 @@ _Seungkwang Lee_, _Nam-Su Jho_, _Myungchul Kim_, [paper (pdf)](https://eprint.ia
 **Conception et analyse formelle de protocoles de sécurité, une application au vote électronique et au paiement mobile**
 _Alicia Filipiak_, [paper (pdf, French)](http://docnum.univ-lorraine.fr/public/DDOC_T_2018_0039_FILIPIAK.pdf)
 
+**Dronecrypt - An Efﬁcient Cryptographic Framework for Small Aerial Drones**
+_Muslum Ozgur Ozmen_, _Attila A. Yavuz_, [paper (pdf)](https://par.nsf.gov/servlets/purl/10080964)
+
 ### 2019
 
 **Higher-Order DCA against Standard Side-Channel Countermeasures**
