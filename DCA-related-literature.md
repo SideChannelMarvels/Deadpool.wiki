@@ -416,6 +416,9 @@ _Alessandro Amadori_, _Wil Michiels_, _Peter Roelse_, [paper (paywall)](https://
 **On the practical security of white-box cryptography**
 _Junwei Wang_, [thesis (pdf)](https://orbilu.uni.lu/bitstream/10993/44291/1/thesis-jwang.pdf)
 
+**CHES 2020로 살펴본 부채널 분석 보안 컨퍼런스 연구 동향**
+_김 한 빛_, _김 희 석*_, [paper (pdf)](https://www.koreascience.or.kr/article/JAKO202006763002939.pdf)
+
 ### 2021
 
 **Dummy Shuffling against Algebraic Attacks in White-box Implementations**
