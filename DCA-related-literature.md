@@ -100,6 +100,9 @@ _Julien Allibert, Benoit Feix, Georges Gagnerot, Ismael Kane, Hugues Thiebeauld 
 **Applying Software Protection to White-Box Cryptography.**
 _Michael Wiener_, PPREW-5 Proceedings of the 5th Program Protection and Reverse Engineering Workshop
 
+**Balanced encoding of intermediate values within a white-box implementation**
+_Wil Michiels_, _Philippe Teuwen_, [patent](https://patents.google.com/patent/US10700849B2/en)
+
 ### 2016
 
 **In the depth of whitebox cryptography algorithms.**
