@@ -410,6 +410,9 @@ _Adrián Ranea_, _Bart Preneel_, [paper (pdf)](https://eprint.iacr.org/2020/1325
 **Screen Gleaning: A Screen Reading TEMPEST Attack on Mobile Devices Exploiting an Electromagnetic Side Channel**
 _Zhuoran Liu_, _Niels Samwel_, _Léo Weissbart_, _Zhengyu Zhao_, _Dirk Lauret_, _Lejla Batina_, _Martha Larson_, [paper (pdf)](https://arxiv.org/pdf/2011.09877.pdf)
 
+**Automating the BGE Attack on White-Box Implementations of AES with External Encodings**
+_Alessandro Amadori_, _Wil Michiels_, _Peter Roelse_, [paper (paywall)](https://ieeexplore.ieee.org/abstract/document/9352195)
+
 ### 2021
 
 **Dummy Shuffling against Algebraic Attacks in White-box Implementations**
@@ -417,9 +420,6 @@ _Alex Biryukov_, _Aleksei Udovenko_, [paper (pdf)](https://eprint.iacr.org/2021/
 
 **Differential Analysis and Fingerprinting of ZombieLoads on Block Ciphers**
 _Till Schlüter_, _Kerstin Lemke-Rust_, [paper (paywall)](https://link.springer.com/chapter/10.1007/978-3-030-68487-7_10)
-
-**Automating the BGE Attack on White-Box Implementations of AES with External Encodings**
-_Alessandro Amadori_, _Wil Michiels_, _Peter Roelse_, [paper (paywall)](https://ieeexplore.ieee.org/abstract/document/9352195)
 
 Media articles
 --------------
