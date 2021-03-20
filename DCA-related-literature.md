@@ -413,6 +413,9 @@ _Zhuoran Liu_, _Niels Samwel_, _Léo Weissbart_, _Zhengyu Zhao_, _Dirk Lauret_, 
 **Automating the BGE Attack on White-Box Implementations of AES with External Encodings**
 _Alessandro Amadori_, _Wil Michiels_, _Peter Roelse_, [paper (paywall)](https://ieeexplore.ieee.org/abstract/document/9352195)
 
+**On the practical security of white-box cryptography**
+_Junwei Wang_, [thesis (pdf)](https://orbilu.uni.lu/bitstream/10993/44291/1/thesis-jwang.pdf)
+
 ### 2021
 
 **Dummy Shuffling against Algebraic Attacks in White-box Implementations**
