@@ -392,6 +392,9 @@ _Boris Skoric_, _Wil Michiels_, [paper (pdf)](https://arxiv.org/pdf/2004.04457)
 **Security Assessment of White-Box Design Submissions of the CHES 2017 CTF Challenge**
 _Estuardo Alpirez Bock_, _Alexander Treff_, [paper (pdf)](https://eprint.iacr.org/2020/342.pdf)
 
+**Design of white-box encryption schemes for mobile applications security**
+_Sandra Rasoamiaramanana_, [thesis (pdf)](https://hal.univ-lorraine.fr/tel-02949394/document)
+
 ### 2021
 
 **Dummy Shuffling against Algebraic Attacks in White-box Implementations**
