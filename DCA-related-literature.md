@@ -404,6 +404,9 @@ _Máté Horváth_, _Levente Buttyán_, [book (paywall)](https://link.springer.co
 **HMAC and "Secure Preferences": Revisiting Chromium-Based Browsers Security**
 _Pablo Picazo-Sanchez_, _Gerardo Schneider_, _Andrei Sabelfeld_, [paper (paywall)](https://link.springer.com/chapter/10.1007%2F978-3-030-65411-5_6)
 
+**On Self-Equivalence Encodings in White-Box Implementations**
+_Adrián Ranea_, _Bart Preneel_, [paper (pdf)](https://eprint.iacr.org/2020/1325.pdf)
+
 ### 2021
 
 **Dummy Shuffling against Algebraic Attacks in White-box Implementations**
