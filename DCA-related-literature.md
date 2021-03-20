@@ -412,6 +412,9 @@ _Adrián Ranea_, _Bart Preneel_, [paper (pdf)](https://eprint.iacr.org/2020/1325
 **Dummy Shuffling against Algebraic Attacks in White-box Implementations**
 _Alex Biryukov_, _Aleksei Udovenko_, [paper (pdf)](https://eprint.iacr.org/2021/290.pdf)
 
+**Differential Analysis and Fingerprinting of ZombieLoads on Block Ciphers**
+_Till Schlüter_, _Kerstin Lemke-Rust_, [paper (paywall)](https://link.springer.com/chapter/10.1007/978-3-030-68487-7_10)
+
 Media articles
 --------------
 
