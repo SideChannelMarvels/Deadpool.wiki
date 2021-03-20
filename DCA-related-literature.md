@@ -407,6 +407,9 @@ _Pablo Picazo-Sanchez_, _Gerardo Schneider_, _Andrei Sabelfeld_, [paper (paywall
 **On Self-Equivalence Encodings in White-Box Implementations**
 _Adrián Ranea_, _Bart Preneel_, [paper (pdf)](https://eprint.iacr.org/2020/1325.pdf)
 
+**Screen Gleaning: A Screen Reading TEMPEST Attack on Mobile Devices Exploiting an Electromagnetic Side Channel**
+_Zhuoran Liu_, _Niels Samwel_, _Léo Weissbart_, _Zhengyu Zhao_, _Dirk Lauret_, _Lejla Batina_, _Martha Larson_, [paper (pdf)](https://arxiv.org/pdf/2011.09877.pdf)
+
 ### 2021
 
 **Dummy Shuffling against Algebraic Attacks in White-box Implementations**
