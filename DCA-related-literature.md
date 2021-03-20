@@ -418,6 +418,9 @@ _Alex Biryukov_, _Aleksei Udovenko_, [paper (pdf)](https://eprint.iacr.org/2021/
 **Differential Analysis and Fingerprinting of ZombieLoads on Block Ciphers**
 _Till Schlüter_, _Kerstin Lemke-Rust_, [paper (paywall)](https://link.springer.com/chapter/10.1007/978-3-030-68487-7_10)
 
+**Automating the BGE Attack on White-Box Implementations of AES with External Encodings**
+_Alessandro Amadori_, _Wil Michiels_, _Peter Roelse_, [paper (paywall)](https://ieeexplore.ieee.org/abstract/document/9352195)
+
 Media articles
 --------------
 
