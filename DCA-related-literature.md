@@ -431,7 +431,7 @@ _김 한 빛_, _김 희 석*_, [paper (pdf)](https://www.koreascience.or.kr/arti
 _Alex Biryukov_, _Aleksei Udovenko_, [paper (pdf)](https://eprint.iacr.org/2021/290.pdf)
 
 **Differential Analysis and Fingerprinting of ZombieLoads on Block Ciphers**
-_Till Schlüter_, _Kerstin Lemke-Rust_, [paper (paywall)](https://link.springer.com/chapter/10.1007/978-3-030-68487-7_10)
+_Till Schlüter_, _Kerstin Lemke-Rust_, [paper (pdf)](https://publications.cispa.saarland/3276/1/paper_with_link.pdf)
 
 **A White-Box Speck Implementation using Self-Equivalence Encodings**
 _Joachim Vandersmissen_, [thesis (pdf)](https://www.esat.kuleuven.be/cosic/publications/thesis-413.pdf)
