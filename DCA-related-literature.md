@@ -283,6 +283,9 @@ _Alicia Filipiak_, [paper (pdf, French)](http://docnum.univ-lorraine.fr/public/D
 **Dronecrypt - An Efﬁcient Cryptographic Framework for Small Aerial Drones**
 _Muslum Ozgur Ozmen_, _Attila A. Yavuz_, [paper (pdf)](https://par.nsf.gov/servlets/purl/10080964)
 
+**Functionality Analysis of Binaries**
+ _Patrick F. Kochberger_, [thesis (pdf)](https://phaidra.fhstp.ac.at/detail/o:2835.pdf)
+
 ### 2019
 
 **Higher-Order DCA against Standard Side-Channel Countermeasures**
@@ -429,6 +432,51 @@ _Alex Biryukov_, _Aleksei Udovenko_, [paper (pdf)](https://eprint.iacr.org/2021/
 
 **Differential Analysis and Fingerprinting of ZombieLoads on Block Ciphers**
 _Till Schlüter_, _Kerstin Lemke-Rust_, [paper (paywall)](https://link.springer.com/chapter/10.1007/978-3-030-68487-7_10)
+
+**A White-Box Speck Implementation using Self-Equivalence Encodings**
+_Joachim Vandersmissen_, [thesis (pdf)](https://www.esat.kuleuven.be/cosic/publications/thesis-413.pdf)
+
+**Structural Attack (and Repair) of Diffused-Input-Blocked-Output White-Box Cryptography**
+_Claude Carlet_, _Sylvain Guilley_, _Sihem Mesnager_, [paper (pdf)](https://tches.iacr.org/index.php/TCHES/article/download/9060/8647/6491)
+
+**Mathematical countermeasures against implementation attacks**
+_Pinar Çomak_, [thesis (pdf)](https://acikbilim.yok.gov.tr/bitstream/handle/20.500.12812/223467/yokAcikBilim_10333587.pdf?sequence=-1&isAllowed=y)
+
+**A White-Box Implementation of IDEA**
+_Siyu Pang_, _Tingting Lin_, _Xuejia Lai_, _Zheng Gong_, [paper (pdf)](https://www.mdpi.com/2073-8994/13/6/1066/pdf)
+
+**Enhanced Encodings for White-Box Designs**
+_Alberto Battistello_, _Laurent Castelnovi_, _Thomas Chabrier_, [paper (pdf)](https://cardis2021.its.uni-luebeck.de/papers/CARDIS2021_Battistello.pdf)
+
+**Adaptive Side-Channel Analysis Model and Its Applications to White-Box Block Cipher Implementations**
+_Yufeng Tang_, _Zheng Gong_, _Tao Sun_, _Jinhai Chen_, _Fan Zhang_, [paper (paywall)](https://link.springer.com/chapter/10.1007/978-3-030-88323-2_22)
+
+**白盒SM4的分析与改进**
+_张跃宇_, _徐东_, _陈杰_, [paper (pdf)](https://jeit.ac.cn/article/exportPdf?id=ce3a218d-5a5b-49c5-a3cd-7b86562c492d)
+
+**Gömülü sistemlerde şifreleme algoritmalarının gerçeklenmesi ve yan kanal ataklarına karşı güçlendirilmesi**
+_Mehmet Şahin Açikkapi_, [thesis (pdf)](https://acikbilim.yok.gov.tr/bitstream/handle/20.500.12812/400963/yokAcikBilim_10335023.pdf?sequence=-1&isAllowed=y)
+
+**Online template attacks: Revisited**
+_Alejandro Cabrera Aldaya_, _Billy Bob Brumley_, [paper (pdf)](https://tches.iacr.org/index.php/TCHES/article/download/8967/8545/6295)
+
+**Yoroi: Updatable Whitebox Cryptography**
+_Yuji Koike_, _Takanori Isobe_, [paper (pdf)](https://tches.iacr.org/index.php/TCHES/article/download/9076/8663/6519)
+
+**How Not to Protect Your IP -- An Industry-Wide Break of IEEE 1735 Implementations**
+_Julian Speith_, _Florian Schweins_, _Maik Ender_, _Marc Fyrbiak_, _Alexander May_, _Christof Paar_, [paper (pdf)](https://arxiv.org/pdf/2112.04838.pdf)
+
+**White-Box ECDSA: Challenges and Existing Solutions**
+_Emmanuelle Dottax_, _Christophe Giraud_, _Agathe Houzelot_, [paper (paywall)](https://link.springer.com/chapter/10.1007/978-3-030-89915-8_9)
+
+**Ark of the ECC: An open-source ECDSA power analysis attack on a FPGA based Curve P-256 implementation**
+_Jean-Pierre Thibault_, _Colin O’Flynn_, _Alex Dewar_, [paper (pdf)](https://eprint.iacr.org/2021/1520.pdf)
+
+**First-Order Side-Channel Leakage Analysis of Masked but Asynchronous AES**
+_Antoine Bouvet_, _Sylvain Guilley_, _Lukas Vlasak_, [paper (paywall)](https://link.springer.com/chapter/10.1007/978-3-030-90553-8_2)
+
+**A DCA-resistant Implementation of SM4 for the White-box Context**
+_Tingting Lin_, _Manfred von Willich_, _Dafu Lou_, _Phil Eisen_, [paper (paywall)](https://dl.acm.org/doi/abs/10.1145/3465413.3488572)
 
 Media articles
 --------------
