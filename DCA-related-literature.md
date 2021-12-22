@@ -489,3 +489,34 @@ NXP blog, 2016, [online](https://blog.nxp.com/security/security-assessment-of-so
 
 **NXP warns cryptographic keys can be hacked**
 _Richard Wilson_, ElectronicsWeekly.com, July 2016, [online](http://www.electronicsweekly.com/news/nxp-warns-cryptographic-keys-can-be-hacked-2016-07/)
+
+Citing SideChannelMarvels
+-------------------------
+
+
+### 2017
+
+**Improved software matching using dynamic information**
+_Pieter De Cremer_, [thesis (pdf)](https://d1wqtxts1xzle7.cloudfront.net/53918644/main.pdf?1500533435=&response-content-disposition=inline%3B+filename%3DImproved_Software_Matching_Using_Dynamic.pdf&Expires=1640201243&Signature=JmZgcdzHvFu1a6xL1geYrgAB9~upXZsfvbXw2J4jsvSfsB7N3ZgHDPKDV4lhDh41TDoVYVeYvexO~nRvQ1R5G57g0rZ0li5QLMppxT0PJCnRElmcnAkYzMA25ZGxfTG8WWX7ZN~mjQvd1DAs1qeRRI3YXPKqX1lVmBaRDKJrU3ctKAPdL5aOOwKQ~eSwJ7-U9M36AyKw1MQdkV25qTCnnwHjjce2u5R00Uv4V0nUnchmx0VpKIueJOkbZ-9JMlyZVS-85Sgu72cCN-qYzjg8LE813S~h~AN10JfCWgqghtI3EtQs7IImue0KYYN4AVGhCEFot1x0mc1VjnWofmB-dg__&Key-Pair-Id=APKAJLOHF5GGSLRBV4ZA)
+
+### 2018 
+
+**Enabling a Control System Approach to Side-Channel and Fault Attacks**
+_Matthew Carter_, [thesis (pdf)](http://ebot.gmu.edu/bitstream/handle/1920/11445/Carter_thesis_2018.pdf?sequence=1&isAllowed=y)
+
+**EM Analysis in the IoT Context: Lessons Learned from an Attack on Thread**
+_Daniel Dinu_, _Ilya Kizhvatov_, [paper (pdf)](https://tches.iacr.org/index.php/TCHES/article/download/833/785/2118)
+
+
+### 2019
+
+**Detection of hardware trojans and DFA attacks on cryptographic systems through residue checking**
+_Ana Lasheras Mas_, [thesis (pdf)](https://upcommons.upc.edu/bitstream/handle/2117/169230/144233.pdf?sequence=1&isAllowed=y)
+
+**A Modular and Optimized Toolbox for Side-Channel Analysis**
+_Alberto Fuentes Rodríguez_, _Luis Hernández Encinas_, _Agustín Martín Muñoz_, _Bernardo Alarcos Alcázar_, [paper (pdf)](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8636501)
+
+### 2021
+
+**Return of ECC dummy point additions: Simple Power Analysis on efficient P-256 implementation**
+_Andy Russon_, [paper (pdf)](https://www.sstic.org/media/SSTIC2021/SSTIC-actes/return_of_ecc_dummy_point_additions_simple_power_a/SSTIC2021-Article-return_of_ecc_dummy_point_additions_simple_power_analysis_on_efficient_p-256_implementation-russon.pdf)
