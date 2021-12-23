@@ -54,7 +54,7 @@ _Joppe W. Bos and Charles Hubain and Wil Michiels and Philippe Teuwen._, SSTIC 2
 A broader version, including DFA, is available:
 
 **White-Box Cryptography: Don’t Forget About Grey-Box Attacks.**
-_Estuardo Alpirez Bock and Joppe W. Bos and Chris Brzuska and Charles Hubain and Wil Michiels and Cristofaro Mune and Eloi Sanfelix Gonzalez and Philippe Teuwen and Alexander Treff_, J Cryptol (2019) [paper (paywall)](https://link.springer.com/article/10.1007/s00145-019-09315-1) ([c](https://scholar.google.be/scholar?oi=bibs&hl=fr&cites=6326824381509585211))
+_Estuardo Alpirez Bock and Joppe W. Bos and Chris Brzuska and Charles Hubain and Wil Michiels and Cristofaro Mune and Eloi Sanfelix Gonzalez and Philippe Teuwen and Alexander Treff_, J Cryptol (2019) [paper (paywall, now free)](https://link.springer.com/article/10.1007/s00145-019-09315-1) ([c](https://scholar.google.be/scholar?oi=bibs&hl=fr&cites=6326824381509585211))
 
 Bibtex:
 
