@@ -478,6 +478,9 @@ _Antoine Bouvet_, _Sylvain Guilley_, _Lukas Vlasak_, [paper (paywall)](https://l
 **A DCA-resistant Implementation of SM4 for the White-box Context**
 _Tingting Lin_, _Manfred von Willich_, _Dafu Lou_, _Phil Eisen_, [paper (paywall)](https://dl.acm.org/doi/abs/10.1145/3465413.3488572)
 
+**A perspective on embracing emerging technologies research for organizational behavior**
+_Jestine Philip_, [paper (pdf)](https://www.emerald.com/insight/content/doi/10.1108/OMJ-10-2020-1063/full/pdf)
+
 Media articles
 --------------
 
