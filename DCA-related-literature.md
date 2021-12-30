@@ -309,9 +309,6 @@ _Sofiane Takarabt_, _Alexander Schaub_, _Adrien Facon_, _Sylvain Guilley_, _Laur
 **White-Box Implementation of Shamir's Identity-based Signature Scheme**
 _Qi Feng_, _Debiao He_, _Huaqun Wang_, _Neeraj Kumar_, _Kim-Kwang_, _Raymond Choo_, [paper (paywall)](https://ieeexplore.ieee.org/abstract/document/8710266)
 
-**White-Box Implementation of the KMAC Message Authentication Code**
-_Jiqiang Lu_, _Zhigang Zhao_, _Huaqun Guo_, [paper (paywall)](https://link.springer.com/chapter/10.1007/978-3-030-34339-2_14)
-
 **Doubly Half-Injective PRGs for Incompressible White-Box Cryptography**
 _Estuardo Alpirez Bock_, _Alessandro Amadori_, _Joppe W. Bos_, _Chris Brzuska_, _Wil Michiels_, [paper (pdf)](https://eprint.iacr.org/2019/329.pdf)
 
@@ -356,6 +353,9 @@ _Yang Shi_, _Wujing Wei_, _Hongfei Fan_, _Man Ho Au_, _Xiapu Luo_, [paper (paywa
 
 **Fast white-box implementations of dedicated ciphers on the ARMv8 architecture**
 _Félix Carvalho Rodrigues_, _Hayato Fujii_, _Ana Clara Zoppi Serpa_, _Giuliano Sider_, _Ricardo Dahab_, _Julio López_, [paper (paywall)](https://link.springer.com/chapter/10.1007/978-3-030-30530-7_17), [slides (pdf)](https://latincrypt2019.cryptojedi.org/slides/latincrypt2019-felix-carvalho-rodrigues.pdf)
+
+**White-Box Implementation of the KMAC Message Authentication Code**
+_Jiqiang Lu_, _Zhigang Zhao_, _Huaqun Guo_, [paper (paywall)](https://link.springer.com/chapter/10.1007/978-3-030-34339-2_14)
 
 ### 2020
 
