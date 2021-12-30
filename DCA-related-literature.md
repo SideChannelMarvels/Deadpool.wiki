@@ -357,9 +357,6 @@ _Yang Shi_, _Wujing Wei_, _Hongfei Fan_, _Man Ho Au_, _Xiapu Luo_, [paper (paywa
 **Fast white-box implementations of dedicated ciphers on the ARMv8 architecture**
 _Félix Carvalho Rodrigues_, _Hayato Fujii_, _Ana Clara Zoppi Serpa_, _Giuliano Sider_, _Ricardo Dahab_, _Julio López_, [paper (paywall)](https://link.springer.com/chapter/10.1007/978-3-030-30530-7_17), [slides (pdf)](https://latincrypt2019.cryptojedi.org/slides/latincrypt2019-felix-carvalho-rodrigues.pdf)
 
-**White-Box Implementation of the KMAC Message Authentication Code**
-_Jiqiang Lu_, _Zhigang Zhao_, _Huaqun Guo_, [paper (paywall)](https://link.springer.com/chapter/10.1007%2F978-3-030-34339-2_14)
-
 ### 2020
 
 **On the Security Goals of White-Box Cryptography**
